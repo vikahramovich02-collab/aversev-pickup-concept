@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Обоснование решений</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;font-family:Inter,Arial,sans-serif;color:#4A4F4F;background:#fff;padding:80px 120px 96px;font-size:15px;line-height:23px}
+h1{font-family:Montserrat;font-size:40px;line-height:48px;color:#00091A;font-weight:700}
+h2{font-family:Montserrat;font-size:22px;line-height:28px;color:#00091A;font-weight:700}
+h3{font-family:Montserrat;font-size:16px;line-height:22px;color:#00091A;font-weight:700}
+.lead{font-size:18px;line-height:28px;margin-top:16px;max-width:820px}
+.k{font-size:12px;font-weight:600;color:#002F87;letter-spacing:.02em}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:56px}
+.box{background:#F2F4F9;border-radius:4px;padding:28px 32px}
+.box ul{margin-top:14px;padding-left:18px}
+.box li{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.d{border:1px solid #E0E6F1;border-radius:4px;padding:28px 32px;display:grid;grid-template-columns:40px 1fr;gap:16px}
+.n{width:32px;height:32px;border-radius:50%;background:#002F87;color:#fff;font-family:Montserrat;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.d p{margin-top:8px}
+.d .why{margin-top:10px;font-size:13px;line-height:20px;color:#80848C}
+.d .why b{color:#00091A;font-weight:600}
+.sect{margin-top:64px}
+.as{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;font-size:14px;line-height:21px}
+.as div{border-top:2px solid #002F87;padding-top:14px}
+.as b{color:#00091A;display:block;margin-bottom:4px}
+</style>
+<script>if(location.hash.includes('figmacapture')){const s=document.createElement('script');s.src='https://mcp.figma.com/mcp/html-to-design/capture.js';s.async=true;document.head.appendChild(s);}</script>
+</head>
+<body>
+<div style="display:flex;justify-content:space-between;align-items:center"><div class="k">АВЕРСЭВ · ТЕСТОВОЕ ЗАДАНИЕ UX/UI · КОНЦЕПТ</div><a href="index.html" style="font-size:14px;font-weight:600;color:#fff;background:#002F87;border-radius:4px;padding:10px 18px;text-decoration:none">Открыть прототип →</a></div>
+<h1 style="margin-top:12px">Самовывоз из магазинов партнёров:<br>обоснование ключевых решений</h1>
+<p class="lead">Страница отвечает на три вопроса покупателя по порядку: подходит ли мне этот способ, где ближайший пункт и как его найти на месте.</p>
+
+<div class="top">
+  <div class="box"><h3>Кто приходит на страницу</h3>
+    <ul>
+      <li>Родители школьников и учителя по всей Беларуси, часто не из Минска</li>
+      <li>Сравнивают способы перед заказом: сколько стоит и сколько ждать</li>
+      <li>Ищут пункт рядом с домом или школой и не хотят блуждать по ТЦ в поисках кассы</li>
+    </ul></div>
+  <div class="box"><h3>Что мешало на текущей странице</h3>
+    <ul>
+      <li>Четыре аккордеона с текстом: способы нельзя сравнить, не открыв каждый</li>
+      <li>Про партнёров одна фраза, а список пунктов спрятан на другой странице</li>
+      <li>Фраза «хранение 7 дней» повторяется в каждом блоке, а то, что сроки в рабочих днях, видно только из сноски</li>
+    </ul></div>
+</div>
+
+<div class="sect"><h2>Решения</h2>
+<div class="grid">
+  <div class="d"><span class="n">1</span><div><h3>Способы доставки — карточки-вкладки вместо аккордеона</h3>
+    <p>Срок и цена видны сразу на всех четырёх способах. Пользователь сравнивает их до того, как куда-то кликнул.</p>
+    <div class="why"><b>Зачем:</b> главный вопрос «что выгоднее» решается одним взглядом. Аккордеон прятал ответ.</div></div></div>
+  <div class="d"><span class="n">2</span><div><h3>Три факта крупно: срок, цена, хранение</h3>
+    <p>Это обязательный минимум из задания, вынесенный в отдельные плашки. Пометка про рабочие дни стоит рядом, а не в сноске.</p>
+    <div class="why"><b>Зачем:</b> «Бесплатно при любой сумме» — главное отличие от Европочты (бесплатно только от 20 BYN), поэтому оно стоит первым.</div></div></div>
+  <div class="d"><span class="n">3</span><div><h3>«Как получить заказ» в 4 шага</h3>
+    <p>Весь путь от корзины до выдачи. Закрывает вопросы «когда идти» и «что сказать в магазине».</p>
+    <div class="why"><b>Зачем:</b> самовывоз у партнёра непривычен, его выбирают, когда понятен процесс.</div></div></div>
+  <div class="d"><span class="n">4</span><div><h3>Поиск: сначала город, потом адрес</h3>
+    <p>Город выбирается селектом и чипами со счётчиком пунктов. Поиск ищет по улице, метро и названию магазина. Быстрые фильтры: «Открыто сейчас», «Работает в выходные», «Рядом с метро», «В ТЦ».</p>
+    <div class="why"><b>Зачем:</b> 48 пунктов в 20 городах — без города список бесполезен. Фильтры отвечают на реальные «можно ли забрать в субботу» и «успею ли после работы».</div></div></div>
+  <div class="d"><span class="n">5</span><div><h3>Карточка пункта в одну строку</h3>
+    <p>Слева фото входа, по нему пункт узнают на улице. Дальше адрес и метро, статус «Открыто до 20:00» с полным графиком, действия «Как пройти» и «На карте».</p>
+    <div class="why"><b>Зачем:</b> вместо расписания, которое нужно пересчитывать в голове, сразу виден ответ: открыто сейчас или нет.</div></div></div>
+  <div class="d"><span class="n">6</span><div><h3>Подробности в боковой панели, а не на отдельной странице</h3>
+    <p>Галерея: вход → схема прохода → пункт выдачи, плюс подсказка «Как найти», график по дням с выделенным сегодняшним, телефон, «Открыть на карте».</p>
+    <div class="why"><b>Зачем:</b> пользователь сравнивает 2–3 пункта, и панель не сбрасывает ему фильтры и место в списке.</div></div></div>
+  <div class="d"><span class="n">7</span><div><h3>Запасной путь, если пункта нет</h3>
+    <p>Под списком стоит блок про Европочту со сроками и порогом бесплатной доставки.</p>
+    <div class="why"><b>Зачем:</b> пустой результат — точка, где теряют покупателя. Сразу даём альтернативу, не уводя со страницы.</div></div></div>
+  <div class="d"><span class="n">8</span><div><h3>Сравнительная таблица и FAQ</h3>
+    <p>Таблица собирает все способы в одном месте, текущий выделен. FAQ отвечает на «не успел забрать», «заберёт другой человек», «откажусь от части».</p>
+    <div class="why"><b>Зачем:</b> снимает возражения до звонка в поддержку.</div></div></div>
+</div></div>
+
+<div class="sect"><h2>Визуальный язык</h2>
+<div class="as">
+  <div><b>Взято с сайта</b>Синий #002F87, тёмный #00091A, фон #F2F4F9, линии #E0E6F1. Montserrat в заголовках, Inter в тексте, радиус 4 px. Шапка, хлебные крошки, боковое меню «Покупателю» и футер — как сейчас.</div>
+  <div><b>Новые компоненты</b>Карточки способов доставки, чипы-фильтры, карточка пункта, боковая панель с галереей, статус работы. Все собраны из существующих стилей кнопок и полей.</div>
+  <div><b>Тестовые данные</b>Названия магазинов, адреса, телефоны, количество пунктов и фото условные (фото сгенерированы). Сроки, цены и хранение взяты с текущей страницы доставки. Ответы в FAQ — предположение, их надо сверить с условиями партнёров.</div>
+</div></div>
+</body>
+</html>
