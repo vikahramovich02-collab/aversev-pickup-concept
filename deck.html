@@ -244,7 +244,7 @@ const S=[...document.querySelectorAll('.slide')];let i=0;
 const all=new URLSearchParams(location.search).has('all');
 if(all)document.body.classList.add('all');
 function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);S.forEach(s=>s.style.transform=`translate(-50%,-50%) scale(${k})`);}
-function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('cnt').textContent=`${i+1} / ${S.length}`;history.replaceState(null,'','#'+(i+1));}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('cnt').textContent=`${i+1} / ${S.length}`;if(!all)history.replaceState(null,'','#'+(i+1));}
 addEventListener('resize',fit);fit();
 const h=parseInt(location.hash.slice(1));go(isNaN(h)?0:h-1);
 addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);});

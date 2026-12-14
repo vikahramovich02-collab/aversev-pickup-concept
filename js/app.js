@@ -265,4 +265,5 @@ const h = location.hash.slice(1); if (TITLES[h]) setMethod(h);
 if (state.mine != null && P[state.mine]) state.city = P[state.mine].city;
 render();
 setInterval(renderList, 60000);
+{ const q = new URLSearchParams(location.search); if (q.has('open')) setTimeout(() => openDrawer(+q.get('open'), +(q.get('g') || 0)), 300); }
 })();
