@@ -255,7 +255,6 @@ body.pdr-open .pdr{visibility:visible;transition:transform .25s ease,visibility 
 .jumps{position:sticky;top:var(--jt,0px);z-index:20;background:#fff;display:flex;gap:32px;margin:-8px 0 28px;border-bottom:1px solid #CCD5E7}
 .jump{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0;border:none;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;color:#333;font:400 16px/20px Inter,Arial,sans-serif;cursor:pointer;transition:color .2s,border-color .2s;white-space:nowrap}
 .jump:hover{color:#002F87}
-.jump--main{color:#002F87;font-weight:500}
 .jump.on{color:#002F87;border-bottom-color:#002F87}
 .jumps.stuck{box-shadow:0 8px 16px -12px rgba(0,9,26,.25)}
 .psearch.flash input{box-shadow:0 0 0 3px rgba(0,77,230,.35);border-color:#004DE6!important;transition:box-shadow .3s}
