@@ -1,0 +1,115 @@
+<div class="account__content ext">
+<h1 class="t1_class">Доставка</h1>
+
+<div class="dmethods" id="dmethods">
+  <div class="dmethod" data-m="tomorrow"><div class="dmethod__t">Сегодня на&nbsp;завтра</div><div class="dmethod__m">Минск · <b>завтра</b> · <b class="green">0&nbsp;BYN</b></div></div>
+  <div class="dmethod active" data-m="partners"><div class="dmethod__t">Самовывоз из&nbsp;магазинов партнёров</div><div class="dmethod__m">от&nbsp;<b>3&nbsp;дней</b> · <b class="green">0&nbsp;BYN</b></div></div>
+  <div class="dmethod" data-m="europost"><div class="dmethod__t">До&nbsp;отделения Европочты</div><div class="dmethod__m">от&nbsp;<b>2&nbsp;дней</b> · <b>0–6&nbsp;BYN</b></div></div>
+  <div class="dmethod" data-m="courier"><div class="dmethod__t">Курьером до&nbsp;двери</div><div class="dmethod__m">от&nbsp;<b>2&nbsp;дней</b> · <b>от&nbsp;6,20&nbsp;BYN</b></div></div>
+</div>
+
+<!-- ============ Самовывоз из магазинов партнёров ============ -->
+<div class="dpanel active" data-p="partners">
+  <div class="infoBlock__header">Привезём заказ в&nbsp;книжный или канцелярский магазин рядом с&nbsp;домом, школой или работой. Бесплатно при любой сумме заказа: <span class="js-total">48&nbsp;пунктов в&nbsp;20&nbsp;городах</span> Беларуси.</div>
+  <table class="table facts">
+    <thead><tr><th>Срок доставки</th><th>Стоимость</th><th>Срок хранения</th></tr></thead>
+    <tbody><tr>
+      <td>до 3 дней<small>по Минску, до 14 дней по&nbsp;Беларуси</small></td>
+      <td class="green">Бесплатно<small>без минимальной суммы</small></td>
+      <td>7 дней<small>с момента SMS о&nbsp;поступлении</small></td>
+    </tr></tbody>
+  </table>
+  <p class="note">* Сроки — в&nbsp;рабочих днях, не&nbsp;считая выходных и&nbsp;праздников.</p>
+
+  <div class="infoBlock" id="how" style="margin-top:32px">
+    <h2>Как получить заказ</h2>
+    <div class="steps">
+      <div class="step"><div class="step__n">1</div><div class="step__t">Оформите заказ</div><div class="step__d">В корзине выберите «Самовывоз из&nbsp;магазина партнёра» и&nbsp;пункт.</div></div>
+      <div class="step"><div class="step__n">2</div><div class="step__t">Дождитесь SMS</div><div class="step__d">Напишем на номер из&nbsp;заказа, когда он поступит в&nbsp;магазин.</div></div>
+      <div class="step"><div class="step__n">3</div><div class="step__t">Приходите 7&nbsp;дней</div><div class="step__d">Срок хранения считается с&nbsp;момента SMS, потом заказ отменится.</div></div>
+      <div class="step"><div class="step__n">4</div><div class="step__t">Назовите номер</div><div class="step__d">Номер заказа из&nbsp;SMS — сотруднику на&nbsp;кассе.</div></div>
+    </div>
+  </div>
+
+  <div class="infoBlock" id="points">
+    <h2>Пункты выдачи</h2>
+    <div class="popular-badges__row" id="cityBadges" style="margin-top:20px"></div>
+    <div class="psearch" id="psearch">
+      <svg class="s-ico"><use xlink:href="aversev/local/templates/aversev_ru_dev/img/icons/sprite.svg#search"></use></svg>
+      <input id="q" type="text" placeholder="Улица, метро или название магазина" autocomplete="off">
+      <span class="s-clr" id="qclr"><svg width="12" height="12" viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13" stroke="#00091a" stroke-width="1.6"/></svg></span>
+    </div>
+    <div class="pfilters" id="pfilters">
+      <label class="chk"><input type="checkbox" data-f="open"><span class="b"></span>Открыто сейчас</label>
+      <label class="chk"><input type="checkbox" data-f="weekend"><span class="b"></span>Работает в&nbsp;выходные</label>
+      <label class="chk"><input type="checkbox" data-f="metro"><span class="b"></span>До&nbsp;7&nbsp;минут от&nbsp;метро</label>
+      <label class="chk"><input type="checkbox" data-f="mall"><span class="b"></span>В&nbsp;торговом центре</label>
+    </div>
+
+    <div class="pbar">
+      <div class="map__title" id="ptitle"></div>
+      <div style="display:flex;gap:24px;align-items:center">
+        <div class="psort" id="psort">Сортировка: <b id="psortName">сначала открытые</b>
+          <div class="dd" id="psortDd"><div data-s="open" class="on">сначала открытые</div><div data-s="name">по названию</div><div data-s="metro">ближе к метро</div></div>
+        </div>
+        <div class="mapToggle" style="border:none;padding:0">
+          <div class="mapToggle__type" data-type="map"><span class="text">Карта</span></div>
+          <label class="mapToggle__trigger trigger" style="margin:0 12px"><input type="checkbox" class="trigger__input" id="viewToggle" checked><span class="trigger__button"></span></label>
+          <div class="mapToggle__type active" data-type="list"><span class="text">Список</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="plist"></div>
+    <div class="pmap" id="pmap" hidden><iframe id="pmapFrame" title="Карта пунктов выдачи" loading="lazy"></iframe></div>
+    <button class="base-btn base-btn--revert pmore" id="pmore"></button>
+
+    <div class="alt">
+      <div><b>Нет магазина-партнёра в&nbsp;вашем городе?</b>Доставим в&nbsp;отделение Европочты за&nbsp;2–3&nbsp;дня, бесплатно при&nbsp;заказе от&nbsp;20&nbsp;BYN.</div>
+      <button class="base-btn base-btn--revert" data-go="europost">Про Европочту</button>
+    </div>
+  </div>
+
+  <div class="infoBlock">
+    <h2>Сравнение способов доставки</h2>
+    <table class="table" style="margin-top:16px">
+      <thead><tr><th style="width:34%">Способ</th><th>Минск</th><th>Беларусь</th><th>Стоимость</th></tr></thead>
+      <tbody>
+        <tr><td>Сегодня на завтра<small>самовывоз из издательства, ул. Олешева, 1</small></td><td>завтра</td><td>—</td><td class="green">бесплатно</td></tr>
+        <tr class="on"><td><b style="font-weight:600">Магазины партнёров</b><small>48 пунктов в 20 городах</small></td><td>до 3 дней</td><td>до 14 дней</td><td class="green">бесплатно</td></tr>
+        <tr><td>Отделение Европочты<small>нужен документ, удостоверяющий личность</small></td><td>до 2 дней</td><td>до 3 дней</td><td>бесплатно от 20 BYN<small>иначе около 6 BYN</small></td></tr>
+        <tr><td>Курьер до двери<small>рабочие дни, 9:00–17:00</small></td><td>до 2 дней</td><td>до 3 дней</td><td>6,20 BYN<small>по Беларуси 9,90 BYN</small></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Сроки — в рабочих днях. Точная стоимость платной доставки указана в корзине.</p>
+  </div>
+
+  <div class="infoBlock">
+    <h2>Частые вопросы</h2>
+    <div class="accordeon infoBlock__accordeon faq" style="margin-top:16px">
+      <div class="accordeon__item"><div class="accordeon__title active"><span>Что будет, если не успею забрать заказ за 7 дней?</span><svg width="16" height="16" class="accordeon__icon"><use xlink:href="aversev/local/templates/aversev_ru_dev/img/icons/sprite.svg#arrow-up"></use></svg></div>
+        <div class="accordeon__content active"><p>Заказ отменится автоматически. Если не успеваете, позвоните в&nbsp;магазин до&nbsp;окончания срока: телефон есть в&nbsp;карточке пункта.</p></div></div>
+      <div class="accordeon__item"><div class="accordeon__title"><span>Может ли забрать заказ другой человек?</span><svg width="16" height="16" class="accordeon__icon"><use xlink:href="aversev/local/templates/aversev_ru_dev/img/icons/sprite.svg#arrow-up"></use></svg></div>
+        <div class="accordeon__content"><p>Да. Перешлите ему SMS с&nbsp;номером заказа.</p></div></div>
+      <div class="accordeon__item"><div class="accordeon__title"><span>Можно ли проверить книги и&nbsp;отказаться от&nbsp;части заказа?</span><svg width="16" height="16" class="accordeon__icon"><use xlink:href="aversev/local/templates/aversev_ru_dev/img/icons/sprite.svg#arrow-up"></use></svg></div>
+        <div class="accordeon__content"><p>Да, проверьте заказ у&nbsp;кассы. Если пособие не&nbsp;подошло или с&nbsp;браком, сотрудник оформит отказ от&nbsp;позиции.</p></div></div>
+      <div class="accordeon__item"><div class="accordeon__title"><span>Почему в&nbsp;Минск 3&nbsp;дня, а&nbsp;в&nbsp;мой город до&nbsp;14?</span><svg width="16" height="16" class="accordeon__icon"><use xlink:href="aversev/local/templates/aversev_ru_dev/img/icons/sprite.svg#arrow-up"></use></svg></div>
+        <div class="accordeon__content"><p>За пределами Минска заказы едут вместе с&nbsp;плановыми поставками книг в&nbsp;магазины, поэтому доставка бесплатная. Быстрее — Европочтой, до&nbsp;3&nbsp;дней.</p></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Другие способы ============ -->
+<div class="dpanel" data-p="tomorrow">
+  <div class="infoBlock__header">Самовывоз из&nbsp;издательства в&nbsp;Минске: ул.&nbsp;Олешева,&nbsp;1, вход со&nbsp;двора. Когда заказ будет готов, придёт SMS.</div>
+  <table class="table facts"><thead><tr><th>Срок доставки</th><th>Стоимость</th><th>Срок хранения</th></tr></thead><tbody><tr><td>завтра<small>не считая выходных и праздников</small></td><td class="green">Бесплатно</td><td>7 дней</td></tr></tbody></table>
+</div>
+<div class="dpanel" data-p="europost">
+  <div class="infoBlock__header">Отделение выбирается в&nbsp;корзине. Когда заказ поступит, придёт SMS. Для получения нужен документ, удостоверяющий личность.</div>
+  <table class="table facts"><thead><tr><th>Срок доставки</th><th>Стоимость</th><th>Срок хранения</th></tr></thead><tbody><tr><td>до 2 дней<small>по Минску, до 3 дней по Беларуси</small></td><td>0–6 BYN<small>бесплатно от 20 BYN</small></td><td>7 дней</td></tr></tbody></table>
+</div>
+<div class="dpanel" data-p="courier">
+  <div class="infoBlock__header">Курьерская служба «Автолайтэкспресс» привезёт заказ до&nbsp;двери в&nbsp;рабочие дни с&nbsp;9:00 до&nbsp;17:00.</div>
+  <table class="table facts"><thead><tr><th>Срок доставки</th><th>Стоимость</th><th>Когда</th></tr></thead><tbody><tr><td>до 2 дней<small>по Минску, до 3 дней по Беларуси</small></td><td>6,20 BYN<small>по Беларуси 9,90 BYN</small></td><td>9:00–17:00<small>рабочие дни</small></td></tr></tbody></table>
+</div>
+</div>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Самовывоз из магазинов партнёров · презентация решения</title>
+<script>if(location.hash.includes('figmacapture')){const s=document.createElement('script');s.src='https://mcp.figma.com/mcp/html-to-design/capture.js';s.async=true;document.head.appendChild(s);}</script>
+<style>
+@font-face{font-family:Inter;font-weight:300;src:url(aversev/local/templates/aversev_ru_dev/assets/build/fonts/inter-light.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(aversev/local/templates/aversev_ru_dev/assets/build/fonts/inter-regular.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(aversev/local/templates/aversev_ru_dev/assets/build/fonts/inter-medium.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(aversev/local/templates/aversev_ru_dev/assets/build/fonts/inter-semibold.woff2)}
+@font-face{font-family:Montserrat;font-weight:600;src:url(aversev/local/templates/aversev_ru_dev/assets/build/fonts/montserrat-semibold.woff2)}
+@font-face{font-family:Montserrat;font-weight:700;src:url(aversev/local/templates/aversev_ru_dev/assets/build/fonts/montserrat-bold.woff2)}
+:root{--navy:#002F87;--blue:#004DE6;--ink:#00091A;--text:#333;--muted:rgba(0,9,26,.5);--line:#CCD5E7;--bg:#F2F4F9;--green:#1E8E4F}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#1a1f2b;font-family:Inter,Arial,sans-serif;color:var(--ink)}
+.stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.slide{width:1920px;height:1080px;background:#fff;position:absolute;left:50%;top:50%;transform-origin:center;display:block;overflow:hidden;padding:96px 120px}
+body:not(.all) .slide:not(.on){display:none!important}
+body.all{background:#e9ecf2}
+body.all .stage{position:static;display:block}
+body.all .slide{position:relative;left:auto;top:auto;transform:none!important;margin:0 auto 40px}
+.ui{position:fixed;bottom:20px;right:24px;display:flex;gap:8px;align-items:center;color:#fff;font:600 13px Inter;z-index:5}
+.ui button{width:40px;height:40px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-size:16px}
+body.all .ui{display:none}
+
+/* типографика слайдов */
+.kick{font:600 18px/24px Inter;color:var(--navy);letter-spacing:.06em;text-transform:uppercase}
+h1{font:700 88px/96px Montserrat,Verdana,sans-serif;letter-spacing:-.02em;margin-top:24px}
+h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margin-top:16px;max-width:1500px}
+.lead{font:300 30px/44px Inter;color:var(--text);margin-top:24px;max-width:1300px}
+.num{position:absolute;right:120px;top:96px;font:600 18px Inter;color:var(--muted)}
+.foot{position:absolute;left:120px;bottom:56px;font:400 16px Inter;color:var(--muted);display:flex;gap:16px;align-items:center}
+.foot i{width:24px;height:4px;background:var(--navy);display:block}
+.grid{display:grid;gap:24px}
+.card{border:1px solid var(--line);padding:32px}
+.card h3{font:600 28px/34px Montserrat,Verdana,sans-serif}
+.card p,.card li{font:400 22px/32px Inter;color:var(--text);margin-top:12px}
+.card ul{padding-left:24px}
+.card.fill{background:var(--bg);border-color:var(--bg)}
+.tag{display:inline-block;font:600 16px/20px Inter;color:#fff;background:var(--navy);padding:6px 12px}
+.shot{border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,9,26,.12);display:block}
+.big{font:700 64px/68px Montserrat,Verdana,sans-serif;color:var(--navy)}
+.metric{border-top:4px solid var(--navy);padding-top:20px}
+.metric b{font:600 26px/32px Inter;display:block}
+.metric span{font:400 20px/28px Inter;color:var(--text);display:block;margin-top:8px}
+.arrow{font:600 22px Inter;color:var(--navy)}
+.pill{display:inline-block;border:1px solid var(--navy);color:var(--navy);border-radius:24px;padding:8px 18px;font:500 20px Inter;margin:6px 8px 0 0}
+.step{display:flex;gap:20px;align-items:flex-start;margin-top:28px}
+.step .n{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;font:600 22px/48px Montserrat;text-align:center;flex:none}
+.step b{font:600 26px/34px Inter;display:block}
+.step span{font:400 21px/30px Inter;color:var(--text)}
+.funnel div{display:flex;align-items:center;gap:16px;margin-top:10px;font:500 21px Inter}
+.funnel .bar{height:48px;background:var(--navy);color:#fff;display:flex;align-items:center;padding:0 18px;font:600 19px Inter}
+.funnel .drop{color:#B85C00;font:600 18px Inter}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+<!-- 1 -->
+<section class="slide" style="padding:0;display:grid;grid-template-columns:860px 1fr">
+  <div style="padding:120px 0 0 120px;position:relative;height:1080px">
+    <img src="aversev/local/templates/aversev_ru_dev/img/header/logo-ru.svg" style="width:260px" alt="">
+    <div class="kick" style="margin-top:150px">Тестовое задание · UX/UI</div>
+    <h1 style="font-size:76px;line-height:84px">Самовывоз из магазинов партнёров</h1>
+    <p class="lead" style="font-size:28px;line-height:40px;max-width:640px">Концепт страницы в&nbsp;разделе «Доставка»: подходит ли мне способ, где ближайший пункт и&nbsp;как его найти на&nbsp;месте</p>
+    <div class="foot" style="bottom:72px"><i></i>Декабрь 2026 · прототип и&nbsp;макет в&nbsp;Figma</div>
+  </div>
+  <div style="background:var(--bg);position:relative;overflow:hidden">
+    <img class="shot" src="deck/s-hero.png" style="position:absolute;left:80px;top:120px;width:1240px">
+    <img class="shot" src="deck/s-drawer2.png" style="position:absolute;left:520px;top:420px;width:440px">
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kick">Задача</div><span class="num">02</span>
+  <h2>Помочь выбрать самовывоз и&nbsp;не&nbsp;заблудиться по&nbsp;дороге за&nbsp;заказом</h2>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:72px">
+    <div class="card"><h3>Информировать</h3><p>Срок, стоимость, срок хранения и&nbsp;условия получения — без чтения сносок.</p></div>
+    <div class="card"><h3>Найти пункт</h3><p>Быстрый поиск среди всех пунктов: город, адрес, метро, режим работы.</p></div>
+    <div class="card"><h3>Дойти до&nbsp;выдачи</h3><p>Фото входа, схема прохода, телефон и&nbsp;переход на&nbsp;интерактивную карту.</p></div>
+  </div>
+  <p class="lead" style="margin-top:64px;font-size:26px">Ограничения: десктоп, визуальный язык текущего сайта (главная, каталог, карточка товара), новые компоненты допустимы.</p>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kick">С чего бы я начала</div><span class="num">03</span>
+  <h2>Сначала данные, потом макет</h2>
+  <p class="lead" style="font-size:26px;line-height:38px">Прежде чем рисовать, я бы посмотрела, как люди уже ведут себя на&nbsp;сайте, и&nbsp;сформулировала гипотезы под конкретные потери.</p>
+  <div class="grid" style="grid-template-columns:1.1fr 1fr;margin-top:48px;gap:40px">
+    <div class="card fill">
+      <h3>Что смотрю в&nbsp;аналитике</h3>
+      <ul>
+        <li><b>Воронка заказа</b>: карточка → корзина → выбор доставки → оформление → получение. На&nbsp;каком шаге и&nbsp;сколько процентов уходит</li>
+        <li><b>Bounce rate</b> и&nbsp;время на&nbsp;странице «Доставка», куда уходят дальше (в&nbsp;«Где купить», в&nbsp;поддержку, с&nbsp;сайта)</li>
+        <li><b>Доля способов доставки</b> по&nbsp;городам и&nbsp;сумме заказа</li>
+        <li><b>Невыкуп и&nbsp;возвраты</b>: процент заказов, не&nbsp;забранных за&nbsp;7&nbsp;дней, по&nbsp;каждому пункту</li>
+        <li><b>Поиск по&nbsp;сайту</b> («самовывоз», «пункт выдачи», названия городов) и&nbsp;обращения в&nbsp;поддержку</li>
+        <li><b>Вебвизор и&nbsp;карта кликов</b>: открывают ли аккордеоны, скроллят ли до&nbsp;карты</li>
+      </ul>
+    </div>
+    <div>
+      <div class="kick" style="color:var(--muted)">Пример, как читаю воронку</div>
+      <div class="funnel" style="margin-top:16px">
+        <div><span class="bar" style="width:640px">Корзина · 100%</span></div>
+        <div><span class="bar" style="width:520px">Выбор доставки · 81%</span><span class="drop">−19%</span></div>
+        <div><span class="bar" style="width:430px">Оформлен · 67%</span><span class="drop">−14%</span></div>
+        <div><span class="bar" style="width:370px">Получен · 58%</span><span class="drop">−9% невыкуп</span></div>
+      </div>
+      <p style="font:400 18px/26px Inter;color:var(--muted);margin-top:20px">Цифры условные: показывают, где искать потери. Реальные значения беру из&nbsp;Метрики и&nbsp;CRM.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kick">Гипотезы для проверки</div><span class="num">04</span>
+  <h2>Что, скорее всего, покажут данные</h2>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:64px">
+    <div class="card"><span class="tag">H1</span><h3 style="margin-top:20px">Не&nbsp;находят пункт</h3><p>Список пунктов только на&nbsp;карте внутри аккордеона. Ждём переходы в&nbsp;«Где купить» и&nbsp;вопросы в&nbsp;поддержку «куда ехать».</p><p class="arrow">→ поиск, фильтры, список</p></div>
+    <div class="card"><span class="tag">H2</span><h3 style="margin-top:20px">Не&nbsp;доходят до&nbsp;выдачи</h3><p>Магазин в&nbsp;ТЦ или во&nbsp;дворе, выдача — у&nbsp;какой-то кассы. Ждём невыкуп выше в&nbsp;сложных точках.</p><p class="arrow">→ фото входа, схема, «Как найти»</p></div>
+    <div class="card"><span class="tag">H3</span><h3 style="margin-top:20px">Не&nbsp;сравнивают способы</h3><p>Условия спрятаны в&nbsp;четырёх аккордеонах. Ждём платную доставку там, где был бы бесплатный самовывоз.</p><p class="arrow">→ карточки способов, таблица</p></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide" style="display:grid;grid-template-columns:720px 1fr;gap:80px">
+  <div>
+    <div class="kick">Что сейчас</div>
+    <h2 style="font-size:52px;line-height:60px">Ответы есть, но&nbsp;их приходится раскапывать</h2>
+    <div class="step"><div class="n">1</div><div><b>Четыре аккордеона</b><span>Сравнить способы можно, только открыв каждый.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Пункты только на&nbsp;карте</b><span>Нет поиска по&nbsp;адресу, режима работы и&nbsp;фото входа.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Повторы и&nbsp;сноски</b><span>«Хранение 7&nbsp;дней» в&nbsp;каждом блоке, рабочие дни — курсивом под&nbsp;звёздочкой.</span></div></div>
+  </div>
+  <div style="position:relative"><img class="shot" src="deck/s-old2.png" style="width:1000px;position:absolute;top:20px;left:0"></div>
+  <span class="num">05</span>
+</section>
+
+<!-- 6 -->
+<section class="slide" style="display:grid;grid-template-columns:640px 1fr;gap:80px">
+  <div>
+    <div class="kick">Решение 1</div>
+    <h2 style="font-size:52px;line-height:60px">Все способы и&nbsp;условия — на&nbsp;одном экране</h2>
+    <div class="step"><div class="n">1</div><div><b>Карточки вместо аккордеона</b><span>Срок и&nbsp;цена видны у&nbsp;всех четырёх способов сразу.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Таблица условий</b><span>Срок, стоимость, хранение — в&nbsp;таблице сайта, как на&nbsp;«Программе лояльности».</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>4 шага получения</b><span>От&nbsp;корзины до&nbsp;кассы: когда идти и&nbsp;что сказать.</span></div></div>
+  </div>
+  <div style="position:relative"><img class="shot" src="deck/s-conditions.png" style="width:1040px;position:absolute;top:40px;left:0"></div>
+  <span class="num">06</span>
+</section>
+
+<!-- 7 -->
+<section class="slide" style="display:grid;grid-template-columns:640px 1fr;gap:80px">
+  <div>
+    <div class="kick">Решение 2</div>
+    <h2 style="font-size:52px;line-height:60px">Найти пункт за&nbsp;пару секунд</h2>
+    <div class="step"><div class="n">1</div><div><b>Город — чипами</b><span>Как на&nbsp;странице «Где купить», со&nbsp;счётчиком пунктов.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Поиск и&nbsp;фильтры</b><span>Улица, метро, название. «Открыто сейчас», «В&nbsp;выходные», «У&nbsp;метро», «В&nbsp;ТЦ».</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Статус вместо расписания</b><span>«Открыто до&nbsp;20:00» считается по&nbsp;текущему времени.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Список / Карта</b><span>Переключатель сайта, карта — Яндекс.</span></div></div>
+  </div>
+  <div style="position:relative"><img class="shot" src="deck/s-points.png" style="width:1040px;position:absolute;top:0;left:0"></div>
+  <span class="num">07</span>
+</section>
+
+<!-- 8 -->
+<section class="slide" style="display:grid;grid-template-columns:640px 1fr;gap:80px">
+  <div>
+    <div class="kick">Решение 3</div>
+    <h2 style="font-size:52px;line-height:60px">Карточка пункта: дойти и&nbsp;забрать</h2>
+    <div class="step"><div class="n">1</div><div><b>Боковая панель</b><span>Не&nbsp;сбрасывает фильтры и&nbsp;место в&nbsp;списке — удобно сравнить 2–3 пункта.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Вход → схема → выдача</b><span>Галерея на&nbsp;весь экран, листается стрелками.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Неделя с&nbsp;«сегодня»</b><span>Телефон, «Как найти», что взять с&nbsp;собой.</span></div></div>
+  </div>
+  <div style="position:relative;display:flex;gap:32px;align-items:flex-start">
+    <img class="shot" src="deck/s-scheme.png" style="width:480px;margin-top:0">
+    <img class="shot" src="deck/s-drawer2.png" style="width:480px;margin-top:80px">
+  </div>
+  <span class="num">08</span>
+</section>
+
+<!-- 9 -->
+<section class="slide" style="display:grid;grid-template-columns:1fr 1fr;gap:80px">
+  <div>
+    <div class="kick">Решение 4</div>
+    <h2 style="font-size:52px;line-height:60px">Доверие и&nbsp;запасные пути</h2>
+    <div class="step"><div class="n">1</div><div><b>Рейтинг и&nbsp;отзывы пункта</b><span>Сколько заказов выдано, сколько обычно едет заказ.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>«Выбрать для заказа»</b><span>Пункт запоминается и&nbsp;подставляется в&nbsp;корзине.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Пусто — не&nbsp;тупик</b><span>Сброс фильтров и&nbsp;переход к&nbsp;Европочте, если в&nbsp;городе нет партнёра.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Таблица и&nbsp;FAQ</b><span>Сравнение способов и&nbsp;ответы до&nbsp;звонка в&nbsp;поддержку.</span></div></div>
+  </div>
+  <div style="padding-top:40px"><img class="shot" src="deck/s-empty.png" style="width:100%"><img class="shot" src="deck/s-drawer2.png" style="width:100%;margin-top:32px;height:380px;object-fit:cover;object-position:0 78%"></div>
+  <span class="num">09</span>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="kick">Как проверю результат</div><span class="num">10</span>
+  <h2>Валидация: юзабилити-тест, потом A/B</h2>
+  <div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin-top:56px;gap:32px">
+    <div class="card fill"><h3>1. Юзабилити-тест</h3><p>5–7 родителей и&nbsp;учителей, задачи: «найди пункт у&nbsp;дома, открытый в&nbsp;субботу», «как пройти к&nbsp;выдаче». Время, ошибки, комментарии.</p></div>
+    <div class="card fill"><h3>2. A/B-тест</h3><p>Старая и&nbsp;новая страница 50/50, 2–4 недели. Сегменты: Минск / регионы, новые / повторные покупатели.</p></div>
+    <div class="card fill"><h3>3. Мониторинг</h3><p>Дашборд в&nbsp;Метрике и&nbsp;CRM: воронка, невыкуп по&nbsp;пунктам, обращения в&nbsp;поддержку.</p></div>
+  </div>
+  <div class="grid" style="grid-template-columns:repeat(5,1fr);margin-top:56px;gap:32px">
+    <div class="metric"><b>Bounce rate ↓</b><span>страницы «Доставка»</span></div>
+    <div class="metric"><b>Конверсия ↑</b><span>шаг «выбор доставки → оформление»</span></div>
+    <div class="metric"><b>Невыкуп ↓</b><span>заказы, не&nbsp;забранные за&nbsp;7&nbsp;дней</span></div>
+    <div class="metric"><b>Обращения ↓</b><span>«где забрать», «как найти»</span></div>
+    <div class="metric"><b>Доля самовывоза ↑</b><span>у&nbsp;партнёров в&nbsp;регионах</span></div>
+  </div>
+  <div class="card" style="margin-top:56px;border-left:4px solid var(--navy)"><p style="margin:0;font-size:24px;line-height:34px">Если метрика не&nbsp;сдвинулась — возвращаюсь к&nbsp;Вебвизору и&nbsp;записям сессий: где именно человек застрял. Решение остаётся гипотезой, пока его не&nbsp;подтвердили данные.</p></div>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="kick">Визуальный язык</div><span class="num">11</span>
+  <h2>Собрано из&nbsp;компонентов сайта</h2>
+  <div class="grid" style="grid-template-columns:1fr 1fr;gap:40px;margin-top:56px">
+    <div class="card"><h3>Взято как есть</h3><p>Шапка, хлебные крошки, меню «Покупателю», футер, таблица, аккордеон, чипы городов и&nbsp;переключатель «Карта / Список» со&nbsp;страницы «Где купить», кнопки сайта.</p>
+      <div style="margin-top:24px;display:flex;gap:12px;align-items:center"><span style="width:56px;height:56px;background:#002F87"></span><span style="width:56px;height:56px;background:#004DE6"></span><span style="width:56px;height:56px;background:#00091A"></span><span style="width:56px;height:56px;background:#F2F4F9;border:1px solid #CCD5E7"></span><span style="width:56px;height:56px;border:1px solid #CCD5E7"></span><span style="font:400 20px Inter;color:var(--muted);margin-left:12px">Montserrat · Inter · без скруглений</span></div></div>
+    <div class="card"><h3>Новые компоненты</h3><p>Карточки способов доставки, строка пункта с&nbsp;фото и&nbsp;статусом, боковая панель с&nbsp;галереей, схема прохода, «Ваш пункт». Все на&nbsp;токенах сайта.</p>
+      <p style="font-size:18px;line-height:26px;color:var(--muted);margin-top:24px">Тестовые данные: названия, адреса, рейтинги, отзывы и&nbsp;фото пунктов условные. Сроки и&nbsp;цены — с&nbsp;текущей страницы «Доставка».</p></div>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="slide" style="background:var(--navy);color:#fff">
+  <div class="kick" style="color:#9DB6FF">Посмотреть вживую</div><span class="num" style="color:rgba(255,255,255,.5)">12</span>
+  <h2 style="color:#fff;font-size:72px;line-height:80px;margin-top:40px">Спасибо!</h2>
+  <p class="lead" style="color:rgba(255,255,255,.85);max-width:1200px">Прототип работает: фильтры, статусы по&nbsp;времени, карточка пункта, галерея, выбор пункта для заказа.</p>
+  <div style="margin-top:80px;font:600 30px/44px Inter">vikahramovich02-collab.github.io/aversev-pickup-concept</div>
+  <div style="margin-top:12px;font:400 24px/34px Inter;color:rgba(255,255,255,.7)">Макет и&nbsp;слайды — в&nbsp;Figma</div>
+</section>
+
+</div>
+<div class="ui"><button id="prev">←</button><span id="cnt"></span><button id="next">→</button></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+const all=new URLSearchParams(location.search).has('all');
+if(all)document.body.classList.add('all');
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);S.forEach(s=>s.style.transform=`translate(-50%,-50%) scale(${k})`);}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('cnt').textContent=`${i+1} / ${S.length}`;history.replaceState(null,'','#'+(i+1));}
+addEventListener('resize',fit);fit();
+const h=parseInt(location.hash.slice(1));go(isNaN(h)?0:h-1);
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);});
+document.getElementById('next').onclick=()=>go(i+1);document.getElementById('prev').onclick=()=>go(i-1);
+document.getElementById('stage').addEventListener('click',e=>{if(!all&&!e.target.closest('a'))go(i+(e.clientX>innerWidth/2?1:-1));});
+</script>
+</body>
+</html>

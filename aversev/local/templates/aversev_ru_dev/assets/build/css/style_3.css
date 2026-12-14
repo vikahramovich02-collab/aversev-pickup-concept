@@ -1,0 +1,25 @@
+/* @media (max-width: 400px) {
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding-left: 24px !important;
+        padding-right: 24px;
+    }
+}
+
+
+@media (min-width: 992px) {
+    .breadcrumbs.js-breadcrumbs .container {
+        width: 100%;
+        max-width: 1920px;
+        margin: 0 auto;
+        padding-left: 112px !important;
+        padding-right: 112px;
+    }
+} */
