@@ -54,6 +54,8 @@ h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margi
 .cta{display:flex;justify-content:space-between;align-items:center;height:80px;padding:0 32px;background:#fff;color:var(--navy);font:600 24px Inter;text-decoration:none}.cta--o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}.cta:hover{background:#E6EDFF}.cta--o:hover{background:rgba(255,255,255,.08)}
 .phone{width:340px;border:10px solid #00091A;border-radius:36px;overflow:hidden;box-shadow:0 30px 60px rgba(0,9,26,.18);flex:none}.phone img{display:block;width:100%}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.tile{background:var(--bg);padding:22px 24px;border-left:4px solid var(--navy)}.tile b{display:block;font:600 22px/28px Inter}.tile span{display:block;font:400 18px/26px Inter;color:var(--text);margin-top:6px}
+.ft{font:600 16px Inter;text-transform:uppercase;letter-spacing:.06em;padding:10px 0;border-bottom:4px solid}.ft.ok{color:#1E8E4F;border-color:#1E8E4F}.ft.bad{color:#B85C00;border-color:#B85C00}.ft.fix{color:var(--navy);border-color:var(--navy)}
+.obs{background:var(--bg);padding:20px 22px;margin-top:14px}.obs b{display:block;font:600 21px/28px Inter}.obs span{display:block;font:400 18px/26px Inter;color:var(--text);margin-top:6px}
 .arrow{font:600 22px Inter;color:var(--navy)}
 .pill{display:inline-block;border:1px solid var(--navy);color:var(--navy);border-radius:24px;padding:8px 18px;font:500 20px Inter;margin:6px 8px 0 0}
 .step{display:flex;gap:20px;align-items:flex-start;margin-top:28px}
@@ -236,9 +238,59 @@ h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margi
   <div class="card" style="margin-top:56px;border-left:4px solid var(--navy)"><p style="margin:0;font-size:24px;line-height:34px">Если метрика не&nbsp;сдвинулась — возвращаюсь к&nbsp;Вебвизору и&nbsp;записям сессий: где именно человек застрял. Решение остаётся гипотезой, пока его не&nbsp;подтвердили данные.</p></div>
 </section>
 
+<!-- 11a -->
+<section class="slide" id="ut1" style="display:grid;grid-template-columns:1fr 760px;gap:64px">
+  <div>
+    <div class="kick">Юзабилити-тест · сценарий</div>
+    <h2 style="font-size:50px;line-height:58px">Созвон, прототип и&nbsp;три задачи из&nbsp;жизни</h2>
+    <div class="card fill" style="margin-top:32px;padding:24px 28px">
+      <div style="font:600 16px Inter;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Респондент</div>
+      <p style="margin-top:8px;font-size:22px;line-height:32px;color:var(--ink)"><b>Мама, 45&nbsp;лет</b>, двое детей: старший в&nbsp;9&nbsp;классе, младший во&nbsp;2-м. Покупает учебники и&nbsp;прописи онлайн, забирает по&nbsp;дороге с&nbsp;работы.</p>
+    </div>
+    <div style="font:600 16px Inter;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:32px">Задания</div>
+    <div class="step" style="margin-top:14px"><div class="n">1</div><div><b>«Найдите пункт у&nbsp;дома, который работает в&nbsp;субботу»</b></div></div>
+    <div class="step" style="margin-top:14px"><div class="n">2</div><div><b>«Заказ в&nbsp;ТЦ. Покажите, куда идти за&nbsp;ним»</b></div></div>
+    <div class="step" style="margin-top:14px"><div class="n">3</div><div><b>«Сравните: забрать самой или курьер — что выгоднее?»</b></div></div>
+    <div style="font:600 16px Inter;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:32px">Что спрашиваю после</div>
+    <p style="font:400 20px/30px Inter;color:var(--text);margin-top:8px">Как вы сейчас выбираете, где забрать заказ? · Что было непонятно? · Чего не&nbsp;хватило, чтобы решиться? · Как бы объяснили это подруге?</p>
+  </div>
+  <div style="padding-top:48px">
+    <img class="shot" src="deck/call.png" style="width:100%">
+    <p style="font:400 17px/24px Inter;color:var(--muted);margin-top:16px">Формат: 30&nbsp;минут, «думай вслух», демонстрация экрана. Фиксирую время на&nbsp;задание, где человек запнулся и&nbsp;что сказал. Лицо респондента скрыто. Сценарий показывает метод работы.</p>
+  </div>
+  <span class="num">12</span>
+</section>
+
+<!-- 11b -->
+<section class="slide" id="ut2">
+  <div class="kick">Юзабилити-тест · как разбираю</div><span class="num">13</span>
+  <h2>Пример разбора: что заметили и&nbsp;что меняем</h2>
+  <p class="lead" style="font-size:22px;line-height:32px;margin-top:16px">Гипотетический пример, чтобы показать метод. Реальные выводы — после 5–7 сессий с&nbsp;родителями и&nbsp;учителями.</p>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px">
+    <div>
+      <div class="ft ok">Удобно</div>
+      <div class="obs"><b>Фото входа</b><span>«Сразу вижу, что это за&nbsp;магазин, не&nbsp;пройду мимо»</span></div>
+      <div class="obs"><b>Статус «Открыто до&nbsp;20:00»</b><span>Не&nbsp;нужно считать дни недели в&nbsp;расписании</span></div>
+      <div class="obs"><b>Цена и&nbsp;срок на&nbsp;вкладках</b><span>Сравнила способы, не&nbsp;открывая каждый</span></div>
+    </div>
+    <div>
+      <div class="ft bad">Неудобно</div>
+      <div class="obs"><b>Не&nbsp;нашла поиск по&nbsp;своей улице</b><span>Сначала листала список, поле поиска заметила со&nbsp;второго раза</span></div>
+      <div class="obs"><b>«А&nbsp;если заберёт муж?»</b><span>Непонятно, нужен ли паспорт или хватит номера из&nbsp;SMS</span></div>
+      <div class="obs"><b>Схема прохода мелкая</b><span>На&nbsp;телефоне хотелось увеличить пальцем</span></div>
+    </div>
+    <div>
+      <div class="ft fix">Что меняю</div>
+      <div class="obs"><b>Поиск выше и&nbsp;с&nbsp;подсказкой</b><span>«Ваша улица или метро» — первым полем после городов</span></div>
+      <div class="obs"><b>Пункт в&nbsp;FAQ и&nbsp;в&nbsp;карточке</b><span>«Забрать может любой человек с&nbsp;номером заказа»</span></div>
+      <div class="obs"><b>Схема — на&nbsp;весь экран</b><span>Тап открывает просмотр с&nbsp;зумом</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- 11 -->
 <section class="slide">
-  <div class="kick">Визуальный язык</div><span class="num">12</span>
+  <div class="kick">Визуальный язык</div><span class="num">14</span>
   <h2>Собрано из&nbsp;компонентов сайта</h2>
   <div class="grid" style="grid-template-columns:1fr 1fr;gap:40px;margin-top:56px">
     <div class="card"><h3>Взято как есть</h3><p>Шапка, хлебные крошки, меню «Покупателю», футер, таблица, аккордеон, чипы городов и&nbsp;переключатель «Карта / Список» со&nbsp;страницы «Где купить», кнопки сайта.</p>
