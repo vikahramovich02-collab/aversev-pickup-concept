@@ -1,5 +1,11 @@
 <div class="account__content ext">
 <h1 class="t1_class">Доставка</h1>
+<div class="jumps" aria-label="Быстрые переходы">
+  <button class="jump jump--main" data-jump="search"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6"/></svg>Найти пункт по&nbsp;улице или метро</button>
+  <button class="jump" data-jump="how">Как получить</button>
+  <button class="jump" data-jump="compare">Сравнить способы</button>
+  <button class="jump" data-jump="faq">Вопросы</button>
+</div>
 
 <div class="dmethods" id="dmethods">
   <div class="dmethod" data-m="tomorrow"><div class="dmethod__t">Сегодня на&nbsp;завтра</div><div class="dmethod__m">Минск · <b>завтра</b> · <b class="green">0&nbsp;BYN</b></div></div>
@@ -70,7 +76,7 @@
     </div>
   </div>
 
-  <div class="infoBlock">
+  <div class="infoBlock" id="compare">
     <h2>Сравнение способов доставки</h2>
     <table class="table" style="margin-top:16px">
       <thead><tr><th style="width:34%">Способ</th><th>Минск</th><th>Беларусь</th><th>Стоимость</th></tr></thead>
@@ -84,7 +90,7 @@
     <p class="note">Сроки — в рабочих днях. Точная стоимость платной доставки указана в корзине.</p>
   </div>
 
-  <div class="infoBlock">
+  <div class="infoBlock" id="faq">
     <h2>Частые вопросы</h2>
     <div class="accordeon infoBlock__accordeon faq" style="margin-top:16px">
       <div class="accordeon__item"><div class="accordeon__title active"><span>Что будет, если не успею забрать заказ за 7 дней?</span><svg width="16" height="16" class="accordeon__icon"><use xlink:href="aversev/local/templates/aversev_ru_dev/img/icons/sprite.svg#arrow-up"></use></svg></div>

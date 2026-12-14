@@ -167,6 +167,16 @@ $$('#pfilters input').forEach(i => i.addEventListener('change', () => { const k 
 
 /* ---------- способы доставки ---------- */
 const TITLES = { tomorrow: 'Сегодня на завтра', partners: 'Самовывоз из магазинов партнёров', europost: 'Доставка до отделения Европочты', courier: 'Доставка курьером' };
+/* быстрые переходы под заголовком: находка с созвона — поиск по улице не замечали */
+document.addEventListener('click', e => {
+  const j = e.target.closest('[data-jump]'); if (!j) return;
+  if (!$('.dmethod.active') || $('.dmethod.active').dataset.m !== 'partners') setMethod('partners');
+  const id = j.dataset.jump === 'search' ? 'psearch' : j.dataset.jump;
+  const el = document.getElementById(id); if (!el) return;
+  const top = el.getBoundingClientRect().top + scrollY - (innerWidth < 768 ? 80 : 120);
+  scrollTo({ top, behavior: 'smooth' });
+  if (id === 'psearch') { setTimeout(() => { $('#q').focus({ preventScroll: true }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }, 450); }
+});
 function setMethod(m) {
   $$('.dmethod').forEach(x => x.classList.toggle('active', x.dataset.m === m));
   $$('.dpanel').forEach(x => x.classList.toggle('active', x.dataset.p === m));
