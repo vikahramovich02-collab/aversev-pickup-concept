@@ -26,7 +26,7 @@ html=f'''<!DOCTYPE html>
 <script>if(location.hash.includes('figmacapture')){{const s=document.createElement('script');s.src='https://mcp.figma.com/mcp/html-to-design/capture.js';s.async=true;document.head.appendChild(s);}}</script>
 </head>
 <body>
-<div class="concept-bar">Концепт для тестового задания UX/UI · не официальный сайт<span class="cb-long"> издательства · пункты, рейтинги и отзывы — тестовые данные</span> · <a href="deck.html">Презентация</a></div>
+<div class="concept-bar">Тестовое UX/UI · не официальный сайт<span class="cb-long"> · данные тестовые</span> · <a href="deck.html">Презентация</a> · <a href="https://www.figma.com/design/SIuxbOGS3jtoNVznhxbRhZ" target="_blank" rel="noopener">Figma</a></div>
 <div class="overlay js-overlay"></div><div class="main-body">
 {header}
 <main class="main-content account info-page delivery-page">{crumbs}{side}<div class="col-9">{content}</div></div></div></main>
