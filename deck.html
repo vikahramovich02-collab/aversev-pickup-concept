@@ -50,6 +50,7 @@ h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margi
 .metric b{font:600 26px/32px Inter;display:block}
 .metric span{font:400 20px/28px Inter;color:var(--text);display:block;margin-top:8px}
 .cta{display:flex;justify-content:space-between;align-items:center;height:80px;padding:0 32px;background:#fff;color:var(--navy);font:600 24px Inter;text-decoration:none}.cta--o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}.cta:hover{background:#E6EDFF}.cta--o:hover{background:rgba(255,255,255,.08)}
+.phone{width:340px;border:10px solid #00091A;border-radius:36px;overflow:hidden;box-shadow:0 30px 60px rgba(0,9,26,.18);flex:none}.phone img{display:block;width:100%}
 .arrow{font:600 22px Inter;color:var(--navy)}
 .pill{display:inline-block;border:1px solid var(--navy);color:var(--navy);border-radius:24px;padding:8px 18px;font:500 20px Inter;margin:6px 8px 0 0}
 .step{display:flex;gap:20px;align-items:flex-start;margin-top:28px}
@@ -201,9 +202,28 @@ h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margi
   <span class="num">09</span>
 </section>
 
+<!-- 10m -->
+<section class="slide" style="display:grid;grid-template-columns:600px 1fr;gap:60px">
+  <div>
+    <div class="kick">Мобильная версия</div>
+    <h2 style="font-size:52px;line-height:60px">Mobile first: пункт выбирают с&nbsp;телефона</h2>
+    <p class="lead" style="font-size:22px;line-height:32px">Ищут пункт по&nbsp;дороге или прямо у&nbsp;ТЦ. Поэтому мобилку проектирую первой, а&nbsp;десктоп её&nbsp;расширяет.</p>
+    <div class="step"><div class="n">1</div><div><b>Свайп вместо переносов</b><span>Способы доставки, города и&nbsp;фильтры листаются пальцем в&nbsp;одну строку.</span></div></div>
+    <div class="step"><div class="n">2</div><div><b>Кнопки на&nbsp;всю ширину</b><span>«Как пройти» и&nbsp;«Выбрать для заказа» — под большой палец, от&nbsp;44&nbsp;px.</span></div></div>
+    <div class="step"><div class="n">3</div><div><b>Карточка — лист снизу</b><span>Фото входа и&nbsp;схема сразу, действия закреплены внизу.</span></div></div>
+    <div class="step"><div class="n">4</div><div><b>Как на&nbsp;сайте сейчас</b><span>Шапка, «таблетки» меню и&nbsp;иконки «Карта / Список» — из&nbsp;мобильной версии aversev.by.</span></div></div>
+  </div>
+  <div style="display:flex;gap:36px;align-items:flex-start;padding-top:20px">
+    <div class="phone"><img src="deck/m-top.png"></div>
+    <div class="phone" style="margin-top:60px"><img src="deck/m-list.png"></div>
+    <div class="phone" style="margin-top:120px"><img src="deck/m-sheet.png"></div>
+  </div>
+  <span class="num">10</span>
+</section>
+
 <!-- 10 -->
 <section class="slide">
-  <div class="kick">Как проверю результат</div><span class="num">10</span>
+  <div class="kick">Как проверю результат</div><span class="num">11</span>
   <h2>Валидация: юзабилити-тест, потом A/B</h2>
   <div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin-top:56px;gap:32px">
     <div class="card fill"><h3>1. Юзабилити-тест</h3><p>5–7 родителей и&nbsp;учителей, задачи: «найди пункт у&nbsp;дома, открытый в&nbsp;субботу», «как пройти к&nbsp;выдаче». Время, ошибки, комментарии.</p></div>
@@ -222,7 +242,7 @@ h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margi
 
 <!-- 11 -->
 <section class="slide">
-  <div class="kick">Визуальный язык</div><span class="num">11</span>
+  <div class="kick">Визуальный язык</div><span class="num">12</span>
   <h2>Собрано из&nbsp;компонентов сайта</h2>
   <div class="grid" style="grid-template-columns:1fr 1fr;gap:40px;margin-top:56px">
     <div class="card"><h3>Взято как есть</h3><p>Шапка, хлебные крошки, меню «Покупателю», футер, таблица, аккордеон, чипы городов и&nbsp;переключатель «Карта / Список» со&nbsp;страницы «Где купить», кнопки сайта.</p>

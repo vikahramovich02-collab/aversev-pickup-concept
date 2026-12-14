@@ -2,6 +2,7 @@ import re,os
 B=os.path.dirname(os.path.abspath(__file__)); R=os.path.dirname(B)
 rd=lambda f: open(os.path.join(B,f),encoding='utf8').read()
 head=rd('_head.html'); header=rd('_header.html'); crumbs=rd('_crumbs.html'); side=rd('_side.html'); footer=rd('_footer.html'); content=rd('content.html')
+header=re.sub(r'srcset="/(local|upload)',r'srcset="aversev/\1',header); footer=re.sub(r'srcset="/(local|upload)',r'srcset="aversev/\1',footer)
 # хлебные крошки: Главная < Покупателю < Доставка < Самовывоз...
 last=re.search(r'<li class="breadcrumbs__item" itemprop="itemListElement" itemscope="itemscope" itemtype="https://schema.org/ListItem"><span itemprop="name">Программа лояльности</span>.*?</li>',crumbs,re.S)
 li_link='<li class="breadcrumbs__item"><a class="link" href="#partners"><span>Доставка</span></a></li><li class="breadcrumbs__item"><span itemprop="name">Самовывоз из магазинов партнёров</span></li>'
@@ -17,7 +18,7 @@ html=f'''<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=1280">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Концепт: самовывоз из магазинов партнёров · тестовое задание</title>
 {head}
@@ -25,7 +26,7 @@ html=f'''<!DOCTYPE html>
 <script>if(location.hash.includes('figmacapture')){{const s=document.createElement('script');s.src='https://mcp.figma.com/mcp/html-to-design/capture.js';s.async=true;document.head.appendChild(s);}}</script>
 </head>
 <body>
-<div class="concept-bar">Концепт для тестового задания UX/UI · не официальный сайт издательства · пункты, рейтинги и отзывы — тестовые данные · <a href="deck.html">Презентация решения</a></div>
+<div class="concept-bar">Концепт для тестового задания UX/UI · не официальный сайт<span class="cb-long"> издательства · пункты, рейтинги и отзывы — тестовые данные</span> · <a href="deck.html">Презентация</a></div>
 <div class="overlay js-overlay"></div><div class="main-body">
 {header}
 <main class="main-content account info-page delivery-page">{crumbs}{side}<div class="col-9">{content}</div></div></div></main>

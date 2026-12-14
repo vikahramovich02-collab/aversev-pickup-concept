@@ -153,3 +153,101 @@ body.pdr-open .pdr{transform:none}
 .pshop{grid-template-columns:120px 1fr 176px}
 .ext .table th{font-size:16px;line-height:22px}
 .gal__nav svg{width:8px!important;height:12px!important}
+
+/* ===== Мобильная версия (mobile first: одна колонка, крупные зоны касания, свайп вместо переносов) ===== */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:1023px){
+  .dmethods{grid-template-columns:repeat(2,1fr)}
+  .dmethod:nth-child(3){margin-left:0}
+  .dmethod:nth-child(n+3){margin-top:-1px}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:767px){
+  .concept-bar{font-size:11px;line-height:14px;padding:6px 12px}
+  .concept-bar .cb-long{display:none}
+  .ext h1{font-size:28px;line-height:34px}
+  .ext .infoBlock h2{font-size:22px;line-height:28px}
+  .ext .infoBlock__header{font-size:16px;line-height:24px}
+
+  /* способы доставки — горизонтальная лента со свайпом */
+  .dmethods{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px 24px;padding:0 16px;scrollbar-width:none}
+  .dmethods::-webkit-scrollbar{display:none}
+  .dmethod,.dmethod:nth-child(n){flex:0 0 72%;margin:0 0 0 -1px;scroll-snap-align:start}
+  .dmethod:first-child{margin-left:0}
+  .dmethod__t{min-height:0}
+
+  /* таблица условий: каждая колонка — строка «подпись · значение» */
+  .ext table.table.facts,.ext table.facts tbody,.ext table.facts tr,.ext table.facts td{display:block;width:100%!important}
+  .ext table.facts thead{display:none}
+  .ext table.facts td{border:1px solid #CCD5E7;padding:14px 16px!important}
+  .ext table.facts td+td{border-top:none}
+  .ext table.facts td:before{content:attr(data-l);display:block;font:600 13px/18px Inter,Arial,sans-serif;color:rgba(0,9,26,.5);margin-bottom:4px}
+
+  /* сравнение способов — свайп по таблице */
+  .ext table.table:not(.facts){display:block;overflow-x:auto;white-space:nowrap}
+  .ext table.table:not(.facts) th,.ext table.table:not(.facts) td{padding:12px 16px}
+
+  /* шаги — вертикальный список с номером слева */
+  .steps{grid-template-columns:1fr}
+  .step,.step:nth-child(n){margin:0 0 -1px 0;display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:16px}
+  .step>*:not(:first-child){grid-column:2}
+  .step>*:first-child{grid-row:span 2;margin:0}
+
+  /* города и фильтры — чипы в одну строку, листаются пальцем */
+  #cityBadges,.popular-badges__row{flex-wrap:nowrap!important;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:0 16px 4px;scrollbar-width:none}
+  #cityBadges::-webkit-scrollbar{display:none}
+  .popular-badges__item{flex:none;padding:8px 14px!important;font-size:15px}
+  .pfilters{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:12px -16px 0;padding:0 16px 4px;scrollbar-width:none}
+  .pfilters::-webkit-scrollbar{display:none}
+  .pfilters .chk,.pfilters label{flex:none;border:1px solid #CCD5E7;padding:9px 12px;white-space:nowrap;font-size:14px}
+  .psearch input{font-size:16px!important;height:48px}
+
+  /* заголовок списка: название, ниже сортировка и переключатель */
+  .pbar{flex-wrap:wrap;gap:10px;margin:20px 0 12px}
+  .pbar .map__title{flex:1 0 100%;font-size:18px}
+  .pbar>*:last-child{margin-left:auto}
+
+  /* карточка пункта: фото + текст, ниже статус и кнопки на всю ширину */
+  .pshop{grid-template-columns:96px 1fr;gap:12px;padding:14px}
+  .pshop__ph{width:96px;height:96px}
+  .pshop__n em{display:block;margin:0}
+  .pshop__a{font-size:15px;line-height:20px}
+  .pshop__l{flex-wrap:wrap;font-size:13px;line-height:18px}
+  .pshop__side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;align-items:center;border-top:1px solid #EEF1F7;padding-top:12px}
+  .pshop__side .pshop__h{margin:0;text-align:right}
+  .pshop__act{grid-column:1/-1;flex-direction:row;align-items:center;margin-top:8px}
+  .pshop__act .base-btn{flex:1;padding:13px 12px;font-size:14px}
+  .pshop__act .lnk{flex:none;padding:0 4px}
+  .pempty{padding:24px 16px}
+  .pmap{height:420px}
+  .alt{flex-direction:column;align-items:stretch;padding:16px}
+
+  /* карточка пункта — полноэкранный лист снизу */
+  .pdr{width:100%;top:auto;height:92vh;height:92dvh;transform:translateY(100%)}
+  body.pdr-open .pdr{transform:none}
+  .pdr:before{content:"";position:absolute;top:8px;left:50%;width:40px;height:4px;margin-left:-20px;background:#CCD5E7}
+  .pdr__h{padding:24px 16px 14px}
+  .pdr__h h2{font-size:20px;line-height:24px}
+  .pdr__b{padding:16px}
+  .gal{height:220px}
+  .pdr__cols{grid-template-columns:1fr;gap:20px}
+  .pdr__f{padding:12px 16px calc(12px + env(safe-area-inset-bottom));flex-wrap:wrap;gap:8px}
+  .pdr__f>*:first-child{flex:1 0 100%}
+  .pdr__f>*:not(:first-child){flex:1;padding-left:8px;padding-right:8px;font-size:13px}
+}
+.pdr{visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+body.pdr-open .pdr{visibility:visible;transition:transform .25s ease,visibility 0s}
+@media (max-width:767px){
+  .pshop__l{display:block}
+  .pshop__l>*{display:inline;vertical-align:middle}
+  .pshop__l svg,.pshop__l i,.pshop__l .m{display:inline-block;vertical-align:-3px;margin-right:4px}
+  .pshop__side{grid-template-columns:1fr}
+  .pshop__side .pshop__h{text-align:left}
+  .gal__nav{width:40px!important;height:40px!important;padding:0!important;display:flex!important;align-items:center;justify-content:center}
+}
+.gal__nav svg{position:static!important;inset:auto!important}
+@media (max-width:767px){
+  .pshop__l>.metro,.pshop__l .metro{display:inline-flex!important;vertical-align:-3px;margin-right:6px}
+}
+@media (max-width:767px){.pshop__l .metro{align-items:center;justify-content:center;line-height:1}}
+@media (max-width:767px){.pbar .map__title{padding:0!important;margin:0!important}.pbar .mapToggle__type.active .icon{fill:#002F87}}

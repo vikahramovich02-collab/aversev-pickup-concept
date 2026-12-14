@@ -117,14 +117,14 @@ function renderList() {
     const st = status(p), mine = p.id === state.mine;
     return `<div class="pshop${state.active === p.id ? ' active' : ''}" data-id="${p.id}">
   <div class="pshop__ph"><img src="img/${p.img}.jpg" alt="Вход: ${p.name}" loading="lazy"><span>3 фото</span></div>
-  <div>
+  <div class="pshop__info">
     ${mine ? '<div style="display:inline-block;background:#002F87;color:#fff;font-size:12px;line-height:16px;font-weight:600;padding:2px 8px;margin-bottom:6px">Ваш пункт</div>' : ''}
     <div class="pshop__n">${hl(p.name)}<em>${p.type}</em></div>
     <div class="pshop__a">${hl(p.addr)}</div>
     <div class="pshop__l">${lm(p)}</div>
     <div class="pshop__l" style="margin-top:6px;color:#00091a">${star}<b style="font-weight:600">${p.rating}</b><span class="muted">· ${p.votes} ${plural(p.votes, 'оценка', 'оценки', 'оценок')} · выдано ${p.issued} заказов</span></div>
   </div>
-  <div>
+  <div class="pshop__side">
     <div class="st ${st.cls}">${st.txt}</div>
     <div class="pshop__h">${hoursShort(p)}</div>
     <div class="pshop__act"><button class="base-btn base-btn--revert" data-open="${p.id}" data-g="1">Как пройти</button>
@@ -263,6 +263,7 @@ $('#dPick').addEventListener('click', () => {
 /* ---------- init ---------- */
 const h = location.hash.slice(1); if (TITLES[h]) setMethod(h);
 if (state.mine != null && P[state.mine]) state.city = P[state.mine].city;
+document.querySelectorAll('.ext table.table').forEach(t => { const h = [...t.querySelectorAll('thead th')].map(x => x.textContent.trim()); t.querySelectorAll('tbody tr').forEach(r => [...r.children].forEach((c, i) => c.dataset.l = h[i] || '')); });
 render();
 setInterval(renderList, 60000);
 { const q = new URLSearchParams(location.search); if (q.has('open')) setTimeout(() => openDrawer(+q.get('open'), +(q.get('g') || 0)), 300); }
