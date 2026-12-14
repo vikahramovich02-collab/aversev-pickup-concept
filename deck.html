@@ -45,6 +45,7 @@ h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margi
 .metric{border-top:4px solid var(--navy);padding-top:20px}
 .metric b{font:600 26px/32px Inter;display:block}
 .metric span{font:400 20px/28px Inter;color:var(--text);display:block;margin-top:8px}
+.cta{display:flex;justify-content:space-between;align-items:center;height:80px;padding:0 32px;background:#fff;color:var(--navy);font:600 24px Inter;text-decoration:none}.cta--o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}.cta:hover{background:#E6EDFF}.cta--o:hover{background:rgba(255,255,255,.08)}
 .arrow{font:600 22px Inter;color:var(--navy)}
 .pill{display:inline-block;border:1px solid var(--navy);color:var(--navy);border-radius:24px;padding:8px 18px;font:500 20px Inter;margin:6px 8px 0 0}
 .step{display:flex;gap:20px;align-items:flex-start;margin-top:28px}
@@ -229,12 +230,21 @@ h2{font:700 56px/64px Montserrat,Verdana,sans-serif;letter-spacing:-.015em;margi
 </section>
 
 <!-- 12 -->
-<section class="slide" style="background:var(--navy);color:#fff">
-  <div class="kick" style="color:#9DB6FF">Посмотреть вживую</div><span class="num" style="color:rgba(255,255,255,.5)">12</span>
-  <h2 style="color:#fff;font-size:72px;line-height:80px;margin-top:40px">Спасибо!</h2>
-  <p class="lead" style="color:rgba(255,255,255,.85);max-width:1200px">Прототип работает: фильтры, статусы по&nbsp;времени, карточка пункта, галерея, выбор пункта для заказа.</p>
-  <div style="margin-top:80px;font:600 30px/44px Inter">vikahramovich02-collab.github.io/aversev-pickup-concept</div>
-  <div style="margin-top:12px;font:400 24px/34px Inter;color:rgba(255,255,255,.7)">Макет и&nbsp;слайды — в&nbsp;Figma</div>
+<section class="slide" id="s12" style="background:var(--navy);color:#fff;padding:0;display:grid;grid-template-columns:900px 1fr">
+  <div style="padding:120px 0 0 120px;position:relative;height:1080px">
+    <div class="kick" style="color:#9DB6FF">Посмотреть вживую</div>
+    <h2 style="color:#fff;font-size:88px;line-height:96px;margin-top:32px">Спасибо!</h2>
+    <p class="lead" style="color:rgba(255,255,255,.85);max-width:680px;font-size:28px;line-height:40px">Прототип работает как настоящий сервис: поиск и&nbsp;фильтры, статус «открыто сейчас», карточка пункта с&nbsp;фото и&nbsp;схемой, выбор пункта для заказа.</p>
+    <div style="display:flex;flex-direction:column;gap:16px;margin-top:64px;width:560px">
+      <a class="cta" href="index.html" target="_blank">Открыть прототип <span>→</span></a>
+      <a class="cta cta--o" href="https://www.figma.com/design/SIuxbOGS3jtoNVznhxbRhZ" target="_blank">Макет и&nbsp;слайды в&nbsp;Figma <span>→</span></a>
+    </div>
+    <div style="position:absolute;left:120px;bottom:72px;font:400 18px Inter;color:rgba(255,255,255,.55)">Концепт для тестового задания · данные пунктов тестовые</div>
+  </div>
+  <div style="position:relative;overflow:hidden">
+    <img src="deck/s-points.png" style="position:absolute;left:40px;top:120px;width:900px;border:1px solid rgba(255,255,255,.2)">
+    <img src="deck/s-drawer2.png" style="position:absolute;left:420px;top:360px;width:460px;box-shadow:0 30px 80px rgba(0,0,0,.35)">
+  </div>
 </section>
 
 </div>
