@@ -173,10 +173,26 @@ document.addEventListener('click', e => {
   if (!$('.dmethod.active') || $('.dmethod.active').dataset.m !== 'partners') setMethod('partners');
   const id = j.dataset.jump === 'search' ? 'psearch' : j.dataset.jump;
   const el = document.getElementById(id); if (!el) return;
-  const top = el.getBoundingClientRect().top + scrollY - (innerWidth < 768 ? 80 : 120);
+  const bar = $('.jumps'); const top = el.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(bar).top) || 0) - bar.offsetHeight - 24;
   scrollTo({ top, behavior: 'smooth' });
   if (id === 'psearch') { setTimeout(() => { $('#q').focus({ preventScroll: true }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }, 450); }
 });
+/* меню прилипает под шапкой сайта и подсвечивает текущий раздел */
+(() => {
+  const bar = $('.jumps'); if (!bar) return;
+  const hdr = [...document.querySelectorAll('header, .header, .header-mobile')].find(h => ['fixed','sticky'].includes(getComputedStyle(h).position));
+  const setTop = () => bar.style.setProperty('--jt', (hdr ? hdr.getBoundingClientRect().height : 0) + 'px');
+  const map = [['search','points'],['how','how'],['compare','compare'],['faq','faq']];
+  const spy = () => {
+    const off = (hdr ? hdr.getBoundingClientRect().height : 0) + bar.offsetHeight + 40;
+    let cur = null;
+    let best = -Infinity;
+    for (const [k, id] of map) { const el = document.getElementById(id); if (!el || !el.offsetParent) continue; const t = el.getBoundingClientRect().top; if (t <= off && t > best) { best = t; cur = k; } }
+    bar.querySelectorAll('.jump').forEach(j => j.classList.toggle('on', j.dataset.jump === cur));
+    bar.classList.toggle('stuck', bar.getBoundingClientRect().top <= parseFloat(getComputedStyle(bar).top) + 1 && scrollY > 0);
+  };
+  setTop(); spy(); addEventListener('resize', setTop); addEventListener('scroll', spy, { passive: true });
+})();
 function setMethod(m) {
   $$('.dmethod').forEach(x => x.classList.toggle('active', x.dataset.m === m));
   $$('.dpanel').forEach(x => x.classList.toggle('active', x.dataset.p === m));

@@ -191,13 +191,28 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
     </div>
     <div>
       <div class="ft fix">Что меняю</div>
-      <div class="obs"><b>Плашки-переходы под заголовком</b><span>«Найти пункт по&nbsp;улице или метро» — сразу к&nbsp;поиску, курсор уже в&nbsp;поле</span></div>
+      <div class="obs"><b>Меню-якоря под заголовком</b><span>Первый пункт — «Найти пункт по&nbsp;улице или метро», курсор сразу в&nbsp;поле</span></div>
       <div class="obs"><b>Пункт в&nbsp;FAQ и&nbsp;в&nbsp;карточке</b><span>«Забрать может любой человек с&nbsp;номером заказа»</span></div>
       <div class="obs"><b>Схема — на&nbsp;весь экран</b><span>Тап открывает просмотр с&nbsp;зумом</span></div>
     </div>
   </div>
 </section>
-<section class="slide"><span class="chip">Визуальный язык</span><span class="num">14</span>
+<section class="slide" id="ut3"><span class="chip">После созвона · что изменила</span><span class="num">14</span>
+<h2 style="max-width:640px;font-size:42px;line-height:50px">Поиск не&nbsp;замечали — добавила меню под заголовком</h2>
+<div style="position:absolute;left:100px;top:330px;width:600px">
+<div class="ft bad" style="padding:14px 20px;font-size:18px">Заметили</div>
+<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>«Сначала листала список»</b><span>Поле поиска по&nbsp;улице нашла со&nbsp;второго раза — оно ниже способов доставки и&nbsp;условий</span></div>
+<div class="ft fix" style="margin-top:20px;padding:14px 20px;font-size:18px">Изменила</div>
+<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>Меню-якоря одной строкой</b><span>Тонкая линия и&nbsp;черточка под активным пунктом — без лишних плашек</span></div>
+<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>Первым — поиск</b><span>Клик прокручивает к&nbsp;полю и&nbsp;сразу ставит в&nbsp;него курсор</span></div>
+<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>Прилипает к&nbsp;верху</b><span>При прокрутке меню остаётся на&nbsp;экране и&nbsp;подсвечивает текущий раздел</span></div>
+<p class="note" style="margin-top:14px">Пример из&nbsp;сценария теста. Проверю: время до&nbsp;первого ввода в&nbsp;поиск и&nbsp;долю кликов по&nbsp;меню.</p></div>
+<div style="position:absolute;left:780px;top:200px;font:600 17px Inter;color:var(--muted)">Было</div><div class="br" style="left:780px;top:240px;width:500px"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners</span></div><div class="mk"><img src="deck/ba-before.png"></div></div>
+<div style="position:absolute;left:1340px;top:200px;font:600 17px Inter;color:var(--muted)">Стало</div><div class="br" style="left:1340px;top:240px;width:500px"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners</span></div><div class="mk"><img src="deck/ba-after.png"><i style="position:absolute;left:4%;top:21%;width:92%;height:10%;border:3px solid #004DE6;border-radius:4px"></i><b style="position:absolute;right:3%;top:12%;background:#004DE6;color:#fff;font:600 14px Inter;padding:4px 10px">новое</b></div></div>
+<div style="position:absolute;left:1340px;top:620px;font:600 17px Inter;color:var(--muted)">При прокрутке</div><div class="br" style="left:1340px;top:660px;width:500px"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners#points</span></div><div class="mk"><img src="deck/ba-sticky.png"></div></div>
+<div style="position:absolute;left:780px;top:660px;width:500px" class="card"><b style="font:700 22px Montserrat;color:var(--navy)">Почему линия, а&nbsp;не&nbsp;кнопки</b><p>Под заголовком уже стоят карточки способов доставки. Ещё один ряд плашек спорил бы с&nbsp;ними за&nbsp;внимание, а&nbsp;строка-меню читается как навигация по&nbsp;странице.</p></div>
+</section>
+<section class="slide"><span class="chip">Визуальный язык</span><span class="num">15</span>
 <h2>Собрано из&nbsp;компонентов сайта</h2>
 <div class="grid" style="grid-template-columns:1fr 1fr;gap:32px;margin-top:52px">
 <div class="card" style="padding:48px;min-height:640px"><div class="cardh" style="margin:-48px -48px 28px;padding:24px 48px">Взято как есть</div><p>Шапка, хлебные крошки, меню «Покупателю», футер, таблица, чипы городов и&nbsp;переключатель «Карта / Список» со&nbsp;страницы «Где купить», кнопки сайта.</p>
