@@ -8,11 +8,11 @@
 
 /* способы доставки */
 .dmethods{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:32px}
-.dmethod{border:1px solid #CCD5E7;margin-left:-1px;padding:16px 16px 18px;background:#F2F4F9;cursor:pointer;position:relative;transition:background .2s}
+.dmethod{display:flex;flex-direction:column;border:1px solid #CCD5E7;margin-left:-1px;padding:16px 16px 18px;background:#F2F4F9;cursor:pointer;position:relative;transition:background .2s}
 .dmethod:first-child{margin-left:0}
 .dmethod:hover{background:#E6EBF3}
 .dmethod__t{font-weight:600;font-size:16px;line-height:20px;letter-spacing:-.01em;min-height:40px}
-.dmethod__m{margin-top:8px;font-size:14px;line-height:20px;color:rgba(0,9,26,.5)}
+.dmethod__m{margin-top:auto;padding-top:8px;font-size:14px;line-height:20px;color:rgba(0,9,26,.5)}
 .dmethod__m b{font-weight:600;color:#00091a}
 .dmethod.active{background:#fff;z-index:1}
 .dmethod.active .dmethod__t{color:#002F87}
@@ -70,6 +70,10 @@
 .pshop.active{box-shadow:inset 4px 0 0 #002F87}
 .pshop__ph{position:relative;width:120px;height:90px;background:#F2F4F9;overflow:hidden}
 .pshop__ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pshop__mini{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:4px}
+.pshop__th{display:block;padding:0;border:1px solid #CCD5E7;background:#F2F4F9;aspect-ratio:4/3;overflow:hidden;cursor:pointer;transition:border-color .2s}
+.pshop__th:hover{border-color:#002F87}
+.pshop__th img,.pshop__th svg{width:100%;height:100%;object-fit:cover;display:block}
 .pshop__ph span{position:absolute;right:4px;bottom:4px;background:rgba(0,9,26,.7);color:#fff;font-size:11px;line-height:14px;padding:2px 6px}
 .pshop__n{font-weight:600;font-size:16px;line-height:22px}
 .pshop__n em{font-style:normal;font-weight:400;font-size:13px;color:rgba(0,9,26,.5);margin-left:8px}
@@ -209,7 +213,7 @@ body.pdr-open .pdr{transform:none}
 
   /* карточка пункта: фото + текст, ниже статус и кнопки на всю ширину */
   .pshop{grid-template-columns:96px 1fr;gap:12px;padding:14px}
-  .pshop__ph{width:96px;height:96px}
+  .pshop__ph{width:96px;height:72px}
   .pshop__n em{display:block;margin:0}
   .pshop__a{font-size:15px;line-height:20px}
   .pshop__l{flex-wrap:wrap;font-size:13px;line-height:18px}

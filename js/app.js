@@ -116,7 +116,8 @@ function renderList() {
   list.innerHTML = r.slice(0, state.shown).map(p => {
     const st = status(p), mine = p.id === state.mine;
     return `<div class="pshop${state.active === p.id ? ' active' : ''}" data-id="${p.id}">
-  <div class="pshop__ph"><img src="img/${p.img}.jpg" alt="Вход: ${p.name}" loading="lazy"><span>3 фото</span></div>
+  <div class="pshop__media"><div class="pshop__ph" data-open="${p.id}" data-g="0"><img src="img/${p.img}.jpg" alt="Вход: ${p.name}" loading="lazy"></div>
+    <div class="pshop__mini">${gallery(p).map((x, k) => `<button class="pshop__th" data-open="${p.id}" data-g="${k}" aria-label="${x.cap}">${x.html}</button>`).join('')}</div></div>
   <div class="pshop__info">
     ${mine ? '<div style="display:inline-block;background:#002F87;color:#fff;font-size:12px;line-height:16px;font-weight:600;padding:2px 8px;margin-bottom:6px">Ваш пункт</div>' : ''}
     <div class="pshop__n">${hl(p.name)}<em>${p.type}</em></div>
