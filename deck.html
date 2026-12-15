@@ -121,6 +121,7 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 .f3__a{display:flex;align-items:center;justify-content:center;font:700 26px Inter;color:var(--muted)}
 .shots3{position:absolute;left:100px;top:510px;width:1720px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .shots3 .br{position:relative;left:auto;top:auto;width:auto}.shots3 .mk{height:330px;overflow:hidden}.s3l{font:600 17px Inter;color:var(--muted);margin-bottom:12px}
+.pg4{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#fff}.pg4>div{padding:16px 20px;border-top:1px solid var(--line);border-left:1px solid var(--line)}.pg4>div:nth-child(-n+2){border-top:0}.pg4>div:nth-child(odd){border-left:0}.pg4 b{display:block;font:600 18px/24px Inter;color:var(--navy)}.pg4 span{display:block;font:400 16px/23px Inter;color:var(--text);margin-top:4px}
 </style>
 </head>
 <body>
@@ -177,7 +178,7 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <p class="lead" style="margin-top:40px;max-width:1400px">Если метрика не&nbsp;сдвинулась — возвращаюсь к&nbsp;Вебвизору и&nbsp;записям сессий. Решение остаётся гипотезой, пока его не&nbsp;подтвердили данные.</p></section>
 <section class="slide" id="ut1"><span class="chip">Юзабилити-тест · как провожу</span><span class="num">14</span>
 <h2 style="max-width:760px">Что проверяю и&nbsp;как</h2>
-<div style="position:absolute;left:100px;top:290px;width:780px">
+<div style="position:absolute;left:100px;top:270px;width:780px">
 <div class="tm"><b>Формат</b><span>Созвон 30&nbsp;минут, кликабельный прототип, «думай вслух». Не&nbsp;подсказываю, только задаю задачи.</span></div>
 <div class="tm"><b>Кто</b><span>5–7 человек: родители школьников и&nbsp;учителя, Минск и&nbsp;регионы. Те, кто уже заказывал учебники онлайн.</span></div>
 <div class="tm"><b>Что фиксирую</b><span>Справился или нет, время, где запнулся, что сказал. После задачи — «насколько легко, от&nbsp;1 до&nbsp;7».</span></div>
@@ -185,6 +186,7 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <div class="hy"><i>Г1</i><div><b>Пункт у&nbsp;дома находят меньше чем за&nbsp;30&nbsp;секунд</b><span>«Найдите пункт у&nbsp;дома, который работает в&nbsp;субботу»</span></div></div>
 <div class="hy"><i>Г2</i><div><b>В&nbsp;ТЦ доходят до&nbsp;кассы без звонка в&nbsp;поддержку</b><span>«Заказ в&nbsp;ТЦ. Покажите, куда идти за&nbsp;ним»</span></div></div>
 <div class="hy"><i>Г3</i><div><b>Способы сравнивают, не&nbsp;открывая каждый</b><span>«Забрать самой или курьер — что выгоднее?»</span></div></div>
+<div class="hy"><i>Г4</i><div><b>Про оплату, возврат и&nbsp;скидки спрашивают прямо на&nbsp;«Доставке»</b><span>«Можно заплатить при получении? А&nbsp;если не&nbsp;заберёте — деньги вернут?»</span></div></div>
 </div>
 <div class="br" style="left:960px;top:200px;width:860px"><div class="bar"><i></i><i></i><i></i><span>Созвон · 30 минут · «думай вслух»</span></div><div class="mk"><img src="deck/call.png"></div></div>
 <p class="note" style="position:absolute;left:960px;top:830px;width:860px">После задач: как выбираете пункт сейчас? Чего не&nbsp;хватило, чтобы решиться? Лицо респондента скрыто.</p></section>
@@ -217,6 +219,27 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <div><div class="s3l">При прокрутке · меню прилипло, курсор в&nbsp;поиске</div><div class="br"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners#points</span></div><div class="mk"><img src="deck/ba-sticky.png"></div></div></div>
 </div>
 <p class="note" style="position:absolute;left:100px;top:930px;width:1720px;font-size:18px"><b style="color:var(--ink)">Почему линия, а&nbsp;не&nbsp;кнопки:</b> под заголовком уже стоят карточки способов, ещё один ряд плашек спорил&nbsp;бы с&nbsp;ними. Строка читается как навигация по&nbsp;странице.</p>
+</section>
+<section class="slide" id="ut4"><span class="chip">Гипотеза · где ищут ответы</span><span class="num">17</span>
+<h2 style="max-width:1500px">На&nbsp;«Доставку» идут за&nbsp;всеми ответами сразу</h2>
+<div class="flow3">
+<div class="f3"><div class="f3__h bad">1 · Гипотеза</div><b>Кликают сразу на&nbsp;«Доставку»</b><span>Сюда приходят те, кто уже выбрал книги или сравнивает магазины. На&nbsp;«Оплату» и&nbsp;«Программу лояльности» отдельно почти не&nbsp;заходят</span></div>
+<div class="f3__a">→</div>
+<div class="f3"><div class="f3__h fix">2 · Изменила</div><ul><li><b>Ответы — в&nbsp;вопросах</b> этой страницы, не&nbsp;новым блоком</li><li><b>Оплата заранее</b> и&nbsp;<b>возврат</b> — в&nbsp;двух вопросах</li><li><b>−15% на&nbsp;класс</b> и&nbsp;<b>накопительная скидка</b> — тоже здесь</li></ul></div>
+<div class="f3__a">→</div>
+<div class="f3"><div class="f3__h ok">3 · Проверю</div><ul><li>На&nbsp;созвоне: задача Г4, ищет ли ответ на&nbsp;других страницах</li><li>Раскрытия этих вопросов</li><li>Переходы «Доставка → Оплата / Лояльность»</li></ul></div>
+</div>
+<div style="position:absolute;left:100px;top:510px;width:800px">
+<div class="s3l">Было · ответы на&nbsp;четырёх страницах</div>
+<div class="pg4">
+<div><b>Доставка</b><span>сроки, цены, хранение 7&nbsp;дней</span></div>
+<div><b>Оплата</b><span>только онлайн, 24&nbsp;часа, возврат без стоимости доставки</span></div>
+<div><b>Программа лояльности</b><span>до&nbsp;15%, засчитывается после «Заказ получен»</span></div>
+<div><b>Родительским комитетам</b><span>−15% от&nbsp;15&nbsp;штук одного пособия</span></div>
+</div>
+<p class="note" style="margin-top:18px;font-size:18px;line-height:27px">Чтобы понять, сколько и&nbsp;когда платить, человек открывает три-четыре вкладки. Тот, кто сравнивает магазины, столько не&nbsp;ищет — уходит к&nbsp;тем, у&nbsp;кого ответ на&nbsp;виду.</p>
+</div>
+<div style="position:absolute;left:960px;top:510px;width:860px"><div class="s3l">Стало · всё в&nbsp;вопросах на&nbsp;«Доставке», ссылки — на&nbsp;полные страницы</div><div class="br" style="position:relative;left:auto;top:auto;width:auto"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners#faq</span></div><div class="mk" style="height:380px;overflow:hidden"><img src="deck/ba-faq.png" style="margin-top:-12%"></div></div></div>
 </section>
 
 <section class="slide dark" id="s12"><span class="chip">Посмотреть вживую</span>
