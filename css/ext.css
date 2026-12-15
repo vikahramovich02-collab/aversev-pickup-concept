@@ -275,3 +275,28 @@ body.pdr-open .pdr{visibility:visible;transition:transform .25s ease,visibility 
 .ki a{margin-top:auto;padding-top:10px;font:500 14px/20px Inter,Arial,sans-serif;color:#002F87;text-decoration:none}.ki a:hover{text-decoration:underline}
 @media (max-width:1023px){.keyinfo{grid-template-columns:repeat(2,1fr)}.ki:nth-child(3){border-left:0}.ki:nth-child(n+3){border-top:1px solid #CCD5E7}}
 @media (max-width:767px){.keyinfo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px -16px 0;border-left:0;border-right:0;scrollbar-width:none}.keyinfo::-webkit-scrollbar{display:none}.ki{flex:0 0 72%;scroll-snap-align:start;border-top:0!important}.ki:nth-child(3){border-left:1px solid #CCD5E7}}
+
+/* мобилка: полосы на всю ширину (у контейнера отступ 20px), строка сортировки не вылезает за экран */
+@media (max-width:767px){
+  .jumps{margin-left:-20px;margin-right:-20px;padding:0 20px}
+  .dmethods{margin-left:-20px;margin-right:-20px;padding:0 20px}
+  #cityBadges,.popular-badges__row,.pfilters{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}
+  .pbar>*:last-child{margin-left:0;width:100%;justify-content:space-between;gap:12px!important}
+  .pbar .psort{min-width:0;font-size:15px}
+}
+@media (max-width:400px){
+  .pbar .mapToggle__type .text{display:none}
+  .pbar .mapToggle__trigger{margin:0 8px!important}
+}
+@media (min-width:768px) and (max-width:1023px){
+  #cityBadges{flex-wrap:wrap}
+}
+@media (max-width:767px){
+  .faq .accordeon__content{padding:12px 20px 16px;font-size:15px;line-height:22px}
+  .faq .accordeon__content p{margin:0}
+  .step__t{margin-top:4px}
+  .pbar .psort{white-space:nowrap;overflow:visible}
+}
+@media (max-width:400px){ .psort__l{display:none} }
+.faq .accordeon__content.active{padding:14px 20px 18px!important}
+.faq .accordeon__content p{margin:0}
