@@ -110,6 +110,10 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 .ph .hi{position:absolute;bottom:7px;left:50%;width:36%;height:5px;margin-left:-18%;border-radius:3px;background:#000;z-index:4}
 .cos{display:flex;flex-direction:column;gap:16px;margin-top:40px;width:540px;position:relative;z-index:2}.cos .co{position:relative;width:auto}
 .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:16px}.kpi{display:flex;gap:16px;align-items:flex-start;background:var(--bg);padding:26px 22px}.kpi i{flex:none;width:36px;height:36px;border-radius:50%;background:#E6EDFF;color:var(--blue);font:700 20px/36px Inter;text-align:center;font-style:normal}.kpi b{display:block;font:600 21px/26px Inter}.kpi span{display:block;font:400 17px/24px Inter;color:var(--text);margin-top:4px}
+.tm{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.tm b{font:700 18px/26px Montserrat;color:var(--navy)}.tm span{font:400 18px/26px Inter;color:var(--text)}
+.hy{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);padding:14px 18px;margin-top:10px}.hy i{font:700 15px/34px Montserrat;font-style:normal;color:#fff;background:var(--navy);min-width:44px;height:34px;text-align:center}.hy b{display:block;font:600 19px/26px Inter;color:var(--ink)}.hy span{display:block;font:400 16px/23px Inter;color:var(--muted);margin-top:2px}
+.ux{margin-top:36px;border:1px solid var(--line);background:#fff}.ux__h,.ux__r{display:grid;grid-template-columns:90px 1.25fr 1fr 1.25fr 220px;gap:24px;padding:16px 24px;align-items:center}.ux__h{background:var(--bg);font:700 16px Montserrat;color:var(--ink)}.ux__r{border-top:1px solid var(--line);font:400 17px/24px Inter;color:var(--text)}.ux__r b{font:600 18px/25px Inter;color:var(--ink)}.ux .g{font:700 15px Montserrat;color:var(--navy)}
+.ux em{font:600 15px Inter;font-style:normal;padding:6px 12px;display:inline-block}.ux em.now{background:var(--navy);color:#fff}.ux em.ab{border:2px solid var(--blue);color:var(--blue)}.ux em.ok{background:var(--bg);color:var(--green)}.ux small{display:block;font:400 14px/19px Inter;color:var(--muted);margin-top:6px}
 </style>
 </head>
 <body>
@@ -164,39 +168,32 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <div class="card" style="min-height:250px;padding:44px"><div class="cardh" style="margin:-44px -44px 24px;padding:24px 44px">03 · Мониторинг</div><p>Дашборд в&nbsp;Метрике и&nbsp;CRM: воронка, невыкуп по&nbsp;пунктам, обращения.</p></div></div>
 <div style="font:700 22px Montserrat;margin-top:44px">Что должно сдвинуться</div><div class="kpis"><div class="kpi"><i>↓</i><div><b>Bounce rate</b><span>страницы «Доставка»</span></div></div><div class="kpi"><i>↑</i><div><b>Конверсия</b><span>выбор доставки → оформление</span></div></div><div class="kpi"><i>↓</i><div><b>Невыкуп</b><span>не&nbsp;забрали за&nbsp;7&nbsp;дней</span></div></div><div class="kpi"><i>↓</i><div><b>Обращения</b><span>«где забрать», «как найти»</span></div></div><div class="kpi"><i>↑</i><div><b>Самовывоз</b><span>доля у&nbsp;партнёров в&nbsp;регионах</span></div></div></div>
 <p class="lead" style="margin-top:40px;max-width:1400px">Если метрика не&nbsp;сдвинулась — возвращаюсь к&nbsp;Вебвизору и&nbsp;записям сессий. Решение остаётся гипотезой, пока его не&nbsp;подтвердили данные.</p></section>
-<section class="slide" id="ut1"><span class="chip">Юзабилити-тест · сценарий</span><span class="num">14</span>
-<h2 style="max-width:760px">Созвон, прототип и&nbsp;три задачи из&nbsp;жизни</h2>
-<div style="position:absolute;left:100px;top:330px;width:760px">
-<div class="card" style="padding:24px 28px"><div class="cardh" style="margin:-24px -28px 14px;padding:16px 28px;font-size:20px">Респондент</div><p style="margin-top:8px">Мама, 45&nbsp;лет, двое детей: старший в&nbsp;9&nbsp;классе, младший во&nbsp;2-м. Покупает учебники и&nbsp;прописи онлайн, забирает по&nbsp;дороге с&nbsp;работы.</p></div>
-<div class="co" data-n="1" style="position:relative;width:auto;margin-top:16px"><b>«Найдите пункт у&nbsp;дома, который работает в&nbsp;субботу»</b></div>
-<div class="co" data-n="2" style="position:relative;width:auto;margin-top:12px"><b>«Заказ в&nbsp;ТЦ. Покажите, куда идти за&nbsp;ним»</b></div>
-<div class="co" data-n="3" style="position:relative;width:auto;margin-top:12px"><b>«Сравните: забрать самой или курьер — что выгоднее?»</b></div>
-<p class="note" style="margin-top:22px;font-size:18px;line-height:27px"><b style="color:var(--ink)">После:</b> как сейчас выбираете, где забрать заказ? Что было непонятно? Чего не&nbsp;хватило, чтобы решиться? Как бы объяснили подруге?</p></div>
-<div class="br" style="left:930px;top:200px;width:890px"><div class="bar"><i></i><i></i><i></i><span>Созвон · 30 минут · «думай вслух»</span></div><div class="mk"><img src="deck/call.png"></div></div>
-<p class="note" style="position:absolute;left:930px;top:850px;width:890px">Фиксирую время на&nbsp;задание, где человек запнулся и&nbsp;что сказал. Лицо респондента скрыто. Сценарий показывает метод работы.</p></section>
-<section class="slide" id="ut2"><span class="chip">Юзабилити-тест · как разбираю</span><span class="num">15</span>
-<h2>Пример разбора: что заметили и&nbsp;что меняем</h2>
-<p class="lead">Гипотетический пример, чтобы показать метод. Реальные выводы — после 5–7 сессий с&nbsp;родителями и&nbsp;учителями.</p>
-<div class="grid" style="grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px">
-    <div>
-      <div class="ft ok">Удобно</div>
-      <div class="obs"><b>Фото входа</b><span>«Сразу вижу, что это за&nbsp;магазин, не&nbsp;пройду мимо»</span></div>
-      <div class="obs"><b>Статус «Открыто до&nbsp;20:00»</b><span>Не&nbsp;нужно считать дни недели в&nbsp;расписании</span></div>
-      <div class="obs"><b>Цена и&nbsp;срок на&nbsp;вкладках</b><span>Сравнила способы, не&nbsp;открывая каждый</span></div>
-    </div>
-    <div>
-      <div class="ft bad">Неудобно</div>
-      <div class="obs"><b>Не&nbsp;нашла поиск по&nbsp;своей улице</b><span>Сначала листала список, поле поиска заметила со&nbsp;второго раза</span></div>
-      <div class="obs"><b>«А&nbsp;если заберёт муж?»</b><span>Непонятно, нужен ли паспорт или хватит номера из&nbsp;SMS</span></div>
-      <div class="obs"><b>Схема прохода мелкая</b><span>На&nbsp;телефоне хотелось увеличить пальцем</span></div>
-    </div>
-    <div>
-      <div class="ft fix">Что меняю</div>
-      <div class="obs"><b>Меню-якоря под заголовком</b><span>Первый пункт — «Найти пункт», курсор сразу в&nbsp;поле</span></div>
-      <div class="obs"><b>Пункт в&nbsp;FAQ и&nbsp;в&nbsp;карточке</b><span>«Забрать может любой человек с&nbsp;номером заказа»</span></div>
-      <div class="obs"><b>Схема — на&nbsp;весь экран</b><span>Тап открывает просмотр с&nbsp;зумом</span></div>
-    </div>
-  </div>
+<section class="slide" id="ut1"><span class="chip">Юзабилити-тест · как провожу</span><span class="num">14</span>
+<h2 style="max-width:760px">Что проверяю и&nbsp;как</h2>
+<div style="position:absolute;left:100px;top:290px;width:780px">
+<div class="tm"><b>Формат</b><span>Созвон 30&nbsp;минут, кликабельный прототип, «думай вслух». Не&nbsp;подсказываю, только задаю задачи.</span></div>
+<div class="tm"><b>Кто</b><span>5–7 человек: родители школьников и&nbsp;учителя, Минск и&nbsp;регионы. Те, кто уже заказывал учебники онлайн.</span></div>
+<div class="tm"><b>Что фиксирую</b><span>Справился или нет, время, где запнулся, что сказал. После задачи — «насколько легко, от&nbsp;1 до&nbsp;7».</span></div>
+<div style="font:700 20px Montserrat;color:var(--ink);margin:26px 0 12px">Гипотеза → задача</div>
+<div class="hy"><i>Г1</i><div><b>Пункт у&nbsp;дома находят меньше чем за&nbsp;30&nbsp;секунд</b><span>«Найдите пункт у&nbsp;дома, который работает в&nbsp;субботу»</span></div></div>
+<div class="hy"><i>Г2</i><div><b>В&nbsp;ТЦ доходят до&nbsp;кассы без звонка в&nbsp;поддержку</b><span>«Заказ в&nbsp;ТЦ. Покажите, куда идти за&nbsp;ним»</span></div></div>
+<div class="hy"><i>Г3</i><div><b>Способы сравнивают, не&nbsp;открывая каждый</b><span>«Забрать самой или курьер — что выгоднее?»</span></div></div>
+</div>
+<div class="br" style="left:960px;top:200px;width:860px"><div class="bar"><i></i><i></i><i></i><span>Созвон · 30 минут · «думай вслух»</span></div><div class="mk"><img src="deck/call.png"></div></div>
+<p class="note" style="position:absolute;left:960px;top:830px;width:860px">После задач: как выбираете пункт сейчас? Чего не&nbsp;хватило, чтобы решиться? Лицо респондента скрыто.</p></section>
+<section class="slide" id="ut2"><span class="chip">Юзабилити-тест · что заметила</span><span class="num">15</span>
+<h2>Что заметила → что с&nbsp;этим делаю</h2>
+<p class="lead" style="max-width:1500px">Меняю сразу, если споткнулись 2+ человека и&nbsp;исправление очевидно. На&nbsp;A/B — если есть два разумных варианта и&nbsp;решить должны цифры.</p>
+<div class="ux">
+<div class="ux__h"><span>Гипотеза</span><span>Что заметила</span><span>Почему так</span><span>Решение</span><span>Куда</span></div>
+<div class="ux__r"><span class="g">Г1</span><span><b>Листала список, поиск нашла со&nbsp;второго раза</b></span><span>Поле ниже карточек способов и&nbsp;условий</span><span>Якорь «Найти пункт» под заголовком, курсор сразу в&nbsp;поле</span><span><em class="now">Поменяла</em></span></div>
+<div class="ux__r"><span class="g">Г2</span><span><b>«А&nbsp;если заберёт муж?»</b></span><span>Нет ответа, кто может получить заказ</span><span>Вопрос в&nbsp;FAQ: «перешлите SMS с&nbsp;номером заказа»</span><span><em class="now">Поменяла</em></span></div>
+<div class="ux__r"><span class="g">Г2</span><span><b>Схему прохода хотелось увеличить пальцем</b></span><span>На&nbsp;телефоне она мелкая</span><span>Тап открывает схему на&nbsp;весь экран</span><span><em class="now">Поменяла</em></span></div>
+<div class="ux__r"><span class="g">Г3</span><span><b>Сравнивала по&nbsp;цене, срок не&nbsp;замечала</b></span><span>Цена зелёная и&nbsp;ярче срока</span><span>A: как сейчас. B: срок крупнее цены</span><span><em class="ab">A/B</em><small>выбор способа → оформление</small></span></div>
+<div class="ux__r"><span class="g">Г1</span><span><b>Переключатель «Карта» не&nbsp;заметила</b></span><span>Пункт ищут по&nbsp;району, а&nbsp;не&nbsp;по&nbsp;адресу</span><span>A: сначала список. B: сначала карта</span><span><em class="ab">A/B</em><small>время до&nbsp;выбора пункта</small></span></div>
+<div class="ux__r"><span class="g">Г1</span><span><b>Статус «Открыто до&nbsp;20:00» читала сразу</b></span><span>Не&nbsp;надо считать дни в&nbsp;расписании</span><span>Оставляю как есть</span><span><em class="ok">Работает</em></span></div>
+</div>
+<p class="note" style="position:absolute;left:100px;bottom:44px">Таблица показывает, как я&nbsp;разбираю сессии. Цифры по&nbsp;гипотезам появятся после 5–7 созвонов.</p>
 </section>
 <section class="slide" id="ut3"><span class="chip">После созвона · что изменила</span><span class="num">16</span>
 <h2 style="max-width:640px;font-size:42px;line-height:50px">Поиск не&nbsp;замечали — добавила меню под заголовком</h2>
