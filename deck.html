@@ -123,6 +123,10 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 .shots3 .br{position:relative;left:auto;top:auto;width:auto}.shots3 .mk{height:330px;overflow:hidden}.s3l{font:600 17px Inter;color:var(--muted);margin-bottom:12px}
 .pg4{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#fff}.pg4>div{padding:16px 20px;border-top:1px solid var(--line);border-left:1px solid var(--line)}.pg4>div:nth-child(-n+2){border-top:0}.pg4>div:nth-child(odd){border-left:0}.pg4 b{display:block;font:600 18px/24px Inter;color:var(--navy)}.pg4 span{display:block;font:400 16px/23px Inter;color:var(--text);margin-top:4px}
 .segs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.segs i{font:500 14px/20px Inter;font-style:normal;color:var(--navy);border:1px solid var(--navy);border-radius:16px;padding:3px 10px}
+.tl4{position:absolute;left:100px;top:270px;width:1720px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.t4{background:#fff;border:1px solid var(--line);padding:0 24px 20px;position:relative}.t4__h{margin:0 -24px 12px;padding:14px 24px;background:var(--bg);font:700 20px Montserrat;color:var(--ink)}.t4__h em{display:block;font:600 15px Inter;font-style:normal;color:var(--navy);margin-bottom:4px}
+.t4__g{font:400 15px/21px Inter;color:var(--muted);margin:0 0 10px}.t4 q{display:block;font:400 17px/24px Inter;color:var(--ink);padding:9px 0;border-top:1px solid var(--line)}.t4 q:before,.t4 q:after{content:none}.t4 q b{color:#fff;background:var(--navy);font:700 12px/20px Montserrat;padding:0 6px;margin-right:6px}
+.rules{position:absolute;left:100px;top:680px;width:1720px;display:grid;grid-template-columns:260px repeat(4,1fr);gap:20px;align-items:start}.rules b{font:700 20px/26px Montserrat;color:var(--ink)}.rules span{font:400 17px/24px Inter;color:var(--text);padding-left:16px;border-left:3px solid var(--navy)}
 </style>
 </head>
 <body>
@@ -174,7 +178,7 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <h2 style="max-width:760px">Что проверяю и&nbsp;как</h2>
 <div style="position:absolute;left:100px;top:260px;width:780px">
 <div class="tm"><b>Формат</b><span>Созвон 30&nbsp;минут, кликабельный прототип, «думай вслух». Не&nbsp;подсказываю, только задаю задачи.</span></div>
-<div class="tm"><b>Кто</b><span>На&nbsp;пилоте — один родитель. Для теста — 5–7 человек из&nbsp;разных сегментов (справа).</span></div>
+<div class="tm"><b>Кто</b><span>Созвон на&nbsp;скрине — гипотетический, с&nbsp;одним родителем. В&nbsp;тесте — 5–7 человек из&nbsp;разных сегментов (справа).</span></div>
 <div class="tm"><b>Что фиксирую</b><span>Справился или нет, время, где запнулся, что сказал. После задачи — «насколько легко, от&nbsp;1 до&nbsp;7».</span></div>
 <div style="font:700 20px Montserrat;color:var(--ink);margin:26px 0 12px">Гипотеза → задача</div>
 <div class="hy"><i>Г1</i><div><b>Пункт у&nbsp;дома находят меньше чем за&nbsp;30&nbsp;секунд</b><span>«Найдите пункт у&nbsp;дома, который работает в&nbsp;субботу»</span></div></div>
@@ -184,7 +188,18 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 </div>
 <div class="br" style="left:960px;top:200px;width:860px"><div class="bar"><i></i><i></i><i></i><span>Созвон · 30 минут · «думай вслух»</span></div><div class="mk"><img src="deck/call.png"></div></div>
 <p class="note" style="position:absolute;left:960px;top:812px;width:860px">После задач: как выбираете пункт сейчас? Чего не&nbsp;хватило, чтобы решиться? Лицо респондента скрыто.</p><div style="position:absolute;left:960px;top:862px;width:860px"><b style="font:700 18px Montserrat;color:var(--ink)">Сегменты для теста</b><span class="segs"><i>родитель младшеклассника</i><i>родитель старшеклассника</i><i>учитель / родкомитет</i><i>Минск</i><i>регионы</i><i>первый заказ</i><i>постоянный покупатель</i></span></div></section>
-<section class="slide" id="ut2"><span class="chip">Юзабилити-тест · что заметила</span><span class="num">14</span>
+<section class="slide" id="ut1b"><span class="chip">Юзабилити-тест · сценарий созвона</span><span class="num">14</span>
+<h2 style="max-width:1500px">30 минут: с&nbsp;чем прихожу и&nbsp;что спрашиваю</h2>
+<div class="tl4">
+<div class="t4"><div class="t4__h"><em>0–5 мин</em>Разогрев</div><p class="t4__g">Узнаю контекст, до&nbsp;прототипа</p><q>Как вы обычно покупаете учебники?</q><q>Где забирали заказ в&nbsp;последний раз и&nbsp;почему там?</q><q>Что раздражает в&nbsp;доставке?</q></div>
+<div class="t4"><div class="t4__h"><em>5–20 мин</em>Задачи на&nbsp;прототипе</div><p class="t4__g">По&nbsp;одной на&nbsp;гипотезу, «думай вслух»</p><q><b>Г1</b> Найдите пункт у&nbsp;дома, который работает в&nbsp;субботу</q><q><b>Г2</b> Заказ в&nbsp;ТЦ. Покажите, куда идти</q><q><b>Г3</b> Забрать самой или курьер — что выгоднее?</q><q><b>Г4</b> Можно заплатить при получении?</q></div>
+<div class="t4"><div class="t4__h"><em>20–27 мин</em>Разбор</div><p class="t4__g">Возвращаюсь к&nbsp;местам, где запнулся</p><q>Что вы искали в&nbsp;этот момент?</q><q>Чего не&nbsp;хватило, чтобы решиться?</q><q>Где бы искали ответ про оплату и&nbsp;скидки?</q></div>
+<div class="t4"><div class="t4__h"><em>27–30 мин</em>Итог</div><p class="t4__g">Оценка и&nbsp;формулировка своими словами</p><q>Насколько легко было, от&nbsp;1 до&nbsp;7?</q><q>Как&nbsp;бы объяснили подруге, где забрать заказ?</q><q>Заказали&nbsp;бы здесь или у&nbsp;другого магазина?</q></div>
+</div>
+<div class="rules"><b>Мои правила на&nbsp;созвоне</b><span>Не&nbsp;подсказываю и&nbsp;не&nbsp;защищаю дизайн</span><span>Молчит 20&nbsp;секунд — спрашиваю «что сейчас ищете?»</span><span>Записываю экран и&nbsp;голос, лицо скрываю</span><span>Сразу после — заметки по&nbsp;каждой гипотезе: прошёл / запнулся / не&nbsp;прошёл</span></div>
+<p class="note" style="position:absolute;left:100px;top:880px;width:1720px;font-size:18px"><b style="color:var(--ink)">Созвон гипотетический:</b> сценарий показывает, как я провожу тест. Реальные выводы — после 5–7 сессий.</p>
+</section>
+<section class="slide" id="ut2"><span class="chip">Юзабилити-тест · что заметила</span><span class="num">15</span>
 <h2>Что заметила → что с&nbsp;этим делаю</h2>
 <p class="lead" style="max-width:1500px">Меняю сразу, если споткнулись 2+ человека и&nbsp;исправление очевидно. На&nbsp;A/B — если есть два разумных варианта и&nbsp;решить должны цифры.</p>
 <div class="ux">
@@ -198,7 +213,7 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 </div>
 <p class="note" style="position:absolute;left:100px;bottom:44px">Таблица показывает, как я&nbsp;разбираю сессии. Цифры по&nbsp;гипотезам появятся после 5–7 созвонов.</p>
 </section>
-<section class="slide" id="ut3"><span class="chip">После созвона · что изменила</span><span class="num">15</span>
+<section class="slide" id="ut3"><span class="chip">После созвона · что изменила</span><span class="num">16</span>
 <h2 style="max-width:1500px">Поиск не&nbsp;замечали — добавила меню под заголовком</h2>
 <div class="flow3">
 <div class="f3"><div class="f3__h bad">1 · Заметила</div><b>«Сначала листала список»</b><span>Поле поиска нашла со&nbsp;второго раза: оно ниже способов доставки и&nbsp;условий</span></div>
@@ -212,9 +227,9 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <div><div class="s3l">Стало · меню под заголовком</div><div class="br"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners</span></div><div class="mk"><img src="deck/ba-after.png"><i style="position:absolute;left:4%;top:21%;width:92%;height:10%;border:3px solid #004DE6;border-radius:4px"></i></div></div></div>
 <div><div class="s3l">При прокрутке · меню прилипло, курсор в&nbsp;поиске</div><div class="br"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners#points</span></div><div class="mk"><img src="deck/ba-sticky.png"></div></div></div>
 </div>
-<p class="note" style="position:absolute;left:100px;top:930px;width:1720px;font-size:18px"><b style="color:var(--ink)">Почему линия, а&nbsp;не&nbsp;кнопки:</b> под заголовком уже стоят карточки способов, ещё один ряд плашек спорил&nbsp;бы с&nbsp;ними. Строка читается как навигация по&nbsp;странице.</p>
+<p class="note" style="position:absolute;left:100px;top:930px;width:1720px;font-size:18px"><b style="color:var(--ink)">Пример на&nbsp;гипотетическом созвоне. Почему линия, а&nbsp;не&nbsp;кнопки:</b> под заголовком уже стоят карточки способов, ещё один ряд плашек спорил&nbsp;бы с&nbsp;ними. Строка читается как навигация по&nbsp;странице.</p>
 </section>
-<section class="slide" id="ut4"><span class="chip">Гипотеза · где ищут ответы</span><span class="num">16</span>
+<section class="slide" id="ut4"><span class="chip">Гипотеза · где ищут ответы</span><span class="num">17</span>
 <h2 style="max-width:1500px">На&nbsp;«Доставку» идут за&nbsp;всеми ответами сразу</h2>
 <div class="flow3">
 <div class="f3"><div class="f3__h bad">1 · Гипотеза</div><b>Кликают сразу на&nbsp;«Доставку»</b><span>Сюда приходят те, кто уже выбрал книги или сравнивает магазины. На&nbsp;«Оплату» и&nbsp;«Программу лояльности» отдельно почти не&nbsp;заходят</span></div>
@@ -236,7 +251,7 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <div style="position:absolute;left:960px;top:510px;width:860px"><div class="s3l">Стало · всё в&nbsp;вопросах на&nbsp;«Доставке», ссылки — на&nbsp;полные страницы</div><div class="br" style="position:relative;left:auto;top:auto;width:auto"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners#faq</span></div><div class="mk" style="height:380px;overflow:hidden"><img src="deck/ba-faq.png" style="margin-top:-12%"></div></div></div>
 </section>
 
-<section class="slide"><span class="chip">Дальше · как проверю результат</span><span class="num">17</span>
+<section class="slide"><span class="chip">Дальше · как проверю результат</span><span class="num">18</span>
 <h2>Валидация: юзабилити-тест, потом A/B</h2>
 <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:52px;gap:28px">
 <div class="card" style="min-height:250px;padding:44px"><div class="cardh" style="margin:-44px -44px 24px;padding:24px 44px">01 · Юзабилити-тест</div><p>5–7 родителей и&nbsp;учителей, задачи из&nbsp;жизни. Время, ошибки, комментарии.</p></div>
