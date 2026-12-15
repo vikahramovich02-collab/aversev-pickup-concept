@@ -114,6 +114,13 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 .hy{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);padding:14px 18px;margin-top:10px}.hy i{font:700 15px/34px Montserrat;font-style:normal;color:#fff;background:var(--navy);min-width:44px;height:34px;text-align:center}.hy b{display:block;font:600 19px/26px Inter;color:var(--ink)}.hy span{display:block;font:400 16px/23px Inter;color:var(--muted);margin-top:2px}
 .ux{margin-top:36px;border:1px solid var(--line);background:#fff}.ux__h,.ux__r{display:grid;grid-template-columns:90px 1.25fr 1fr 1.25fr 220px;gap:24px;padding:16px 24px;align-items:center}.ux__h{background:var(--bg);font:700 16px Montserrat;color:var(--ink)}.ux__r{border-top:1px solid var(--line);font:400 17px/24px Inter;color:var(--text)}.ux__r b{font:600 18px/25px Inter;color:var(--ink)}.ux .g{font:700 15px Montserrat;color:var(--navy)}
 .ux em{font:600 15px Inter;font-style:normal;padding:6px 12px;display:inline-block}.ux em.now{background:var(--navy);color:#fff}.ux em.ab{border:2px solid var(--blue);color:var(--blue)}.ux em.ok{background:var(--bg);color:var(--green)}.ux small{display:block;font:400 14px/19px Inter;color:var(--muted);margin-top:6px}
+.flow3{position:absolute;left:100px;top:280px;width:1720px;display:grid;grid-template-columns:1fr 40px 1.2fr 40px 1fr;align-items:stretch}
+.f3{background:#fff;border:1px solid var(--line);padding:0 24px 20px}.f3__h{margin:0 -24px 14px;padding:12px 24px;font:700 17px Montserrat;background:var(--bg)}.f3__h.bad{color:#B85C00}.f3__h.fix{color:var(--navy)}.f3__h.ok{color:var(--blue)}
+.f3>b{display:block;font:600 20px/27px Inter;color:var(--navy)}.f3>span{display:block;font:400 17px/25px Inter;color:var(--text);margin-top:6px}
+.f3 ul{list-style:none;margin:0;padding:0}.f3 li{font:400 17px/24px Inter;color:var(--text);padding:5px 0 5px 18px;position:relative}.f3 li:before{content:"";position:absolute;left:0;top:14px;width:7px;height:7px;background:var(--navy)}.f3 li b{color:var(--ink);font-weight:600}
+.f3__a{display:flex;align-items:center;justify-content:center;font:700 26px Inter;color:var(--muted)}
+.shots3{position:absolute;left:100px;top:510px;width:1720px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.shots3 .br{position:relative;left:auto;top:auto;width:auto}.shots3 .mk{height:330px;overflow:hidden}.s3l{font:600 17px Inter;color:var(--muted);margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -196,28 +203,22 @@ svg.wires path{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:6 6;
 <p class="note" style="position:absolute;left:100px;bottom:44px">Таблица показывает, как я&nbsp;разбираю сессии. Цифры по&nbsp;гипотезам появятся после 5–7 созвонов.</p>
 </section>
 <section class="slide" id="ut3"><span class="chip">После созвона · что изменила</span><span class="num">16</span>
-<h2 style="max-width:640px;font-size:42px;line-height:50px">Поиск не&nbsp;замечали — добавила меню под заголовком</h2>
-<div style="position:absolute;left:100px;top:330px;width:600px">
-<div class="ft bad" style="padding:14px 20px;font-size:18px">Заметили</div>
-<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>«Сначала листала список»</b><span>Поле поиска по&nbsp;улице нашла со&nbsp;второго раза — оно ниже способов доставки и&nbsp;условий</span></div>
-<div class="ft fix" style="margin-top:20px;padding:14px 20px;font-size:18px">Изменила</div>
-<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>Меню-якоря одной строкой</b><span>Тонкая линия и&nbsp;черточка под активным пунктом — без лишних плашек</span></div>
-<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>Первым — поиск</b><span>Клик прокручивает к&nbsp;полю и&nbsp;сразу ставит в&nbsp;него курсор</span></div>
-<div class="obs" style="min-height:0;padding:16px 20px;margin-top:10px"><b>Прилипает к&nbsp;верху</b><span>При прокрутке меню остаётся на&nbsp;экране и&nbsp;подсвечивает текущий раздел</span></div>
-<p class="note" style="margin-top:14px">Пример из&nbsp;сценария теста. Проверю: время до&nbsp;первого ввода в&nbsp;поиск и&nbsp;долю кликов по&nbsp;меню.</p></div>
-<div style="position:absolute;left:780px;top:200px;font:600 17px Inter;color:var(--muted)">Было</div><div class="br" style="left:780px;top:240px;width:500px"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners</span></div><div class="mk"><img src="deck/ba-before.png"></div></div>
-<div style="position:absolute;left:1340px;top:200px;font:600 17px Inter;color:var(--muted)">Стало</div><div class="br" style="left:1340px;top:240px;width:500px"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners</span></div><div class="mk"><img src="deck/ba-after.png"><i style="position:absolute;left:4%;top:21%;width:92%;height:10%;border:3px solid #004DE6;border-radius:4px"></i><b style="position:absolute;right:3%;top:12%;background:#004DE6;color:#fff;font:600 14px Inter;padding:4px 10px">новое</b></div></div>
-<div style="position:absolute;left:1340px;top:620px;font:600 17px Inter;color:var(--muted)">При прокрутке</div><div class="br" style="left:1340px;top:660px;width:500px"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners#points</span></div><div class="mk"><img src="deck/ba-sticky.png"></div></div>
-<div style="position:absolute;left:780px;top:660px;width:500px" class="card"><b style="font:700 22px Montserrat;color:var(--navy)">Почему линия, а&nbsp;не&nbsp;кнопки</b><p>Под заголовком уже стоят карточки способов доставки. Ещё один ряд плашек спорил бы с&nbsp;ними за&nbsp;внимание, а&nbsp;строка-меню читается как навигация по&nbsp;странице.</p></div>
+<h2 style="max-width:1500px">Поиск не&nbsp;замечали — добавила меню под заголовком</h2>
+<div class="flow3">
+<div class="f3"><div class="f3__h bad">1 · Заметила</div><b>«Сначала листала список»</b><span>Поле поиска нашла со&nbsp;второго раза: оно ниже способов доставки и&nbsp;условий</span></div>
+<div class="f3__a">→</div>
+<div class="f3"><div class="f3__h fix">2 · Изменила</div><ul><li><b>Меню-якоря</b> одной строкой под заголовком</li><li><b>Первым — «Найти пункт»</b>: прокрутка к&nbsp;полю и&nbsp;курсор в&nbsp;нём</li><li><b>Прилипает к&nbsp;верху</b> и&nbsp;подсвечивает раздел</li></ul></div>
+<div class="f3__a">→</div>
+<div class="f3"><div class="f3__h ok">3 · Проверю</div><ul><li>Время до&nbsp;первого ввода в&nbsp;поиск</li><li>Доля кликов по&nbsp;меню</li><li>Сколько листают список, не&nbsp;трогая поиск</li></ul></div>
+</div>
+<div class="shots3">
+<div><div class="s3l">Было</div><div class="br"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners</span></div><div class="mk"><img src="deck/ba-before.png"></div></div></div>
+<div><div class="s3l">Стало · меню под заголовком</div><div class="br"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners</span></div><div class="mk"><img src="deck/ba-after.png"><i style="position:absolute;left:4%;top:21%;width:92%;height:10%;border:3px solid #004DE6;border-radius:4px"></i></div></div></div>
+<div><div class="s3l">При прокрутке · меню прилипло, курсор в&nbsp;поиске</div><div class="br"><div class="bar"><i></i><i></i><i></i><span>aversev.by/pokupatelyu/dostavka/partners#points</span></div><div class="mk"><img src="deck/ba-sticky.png"></div></div></div>
+</div>
+<p class="note" style="position:absolute;left:100px;top:930px;width:1720px;font-size:18px"><b style="color:var(--ink)">Почему линия, а&nbsp;не&nbsp;кнопки:</b> под заголовком уже стоят карточки способов, ещё один ряд плашек спорил&nbsp;бы с&nbsp;ними. Строка читается как навигация по&nbsp;странице.</p>
 </section>
-<section class="slide"><span class="chip">Визуальный язык</span><span class="num">17</span>
-<h2>Собрано из&nbsp;компонентов сайта</h2>
-<div class="grid" style="grid-template-columns:1fr 1fr;gap:32px;margin-top:52px">
-<div class="card" style="padding:48px;min-height:640px"><div class="cardh" style="margin:-48px -48px 28px;padding:24px 48px">Взято как есть</div><p>Шапка, хлебные крошки, меню «Покупателю», футер, таблица, чипы городов и&nbsp;переключатель «Карта / Список» со&nbsp;страницы «Где купить», кнопки сайта.</p>
-<div style="margin-top:28px;display:flex;gap:10px;align-items:center"><span class="sw" style="background:#002F87"></span><span class="sw" style="background:#004DE6"></span><span class="sw" style="background:#00091A"></span><span class="sw" style="background:#F2F4F9;border:1px solid #CCD5E7"></span><span class="sw" style="background:#1E8E4F"></span></div>
-<p style="margin-top:20px"><b style="font:700 32px Montserrat;color:var(--ink)">Montserrat</b> &nbsp; <span style="font:400 28px Inter;color:var(--ink)">Inter</span></p></div>
-<div class="card" style="padding:0;overflow:hidden"><div style="height:380px;overflow:hidden;background:var(--bg)"><img src="deck/x-points.png" style="width:100%;margin-top:-330px"></div><div style="padding:32px 40px"><h3>Новые компоненты</h3><p>Карточки способов, строка пункта с&nbsp;фото и&nbsp;статусом, боковая панель с&nbsp;галереей, схема прохода, плашки-переходы, «Ваш пункт». Всё на&nbsp;токенах сайта.</p>
-<p class="note" style="margin-top:14px">Названия, адреса, рейтинги, отзывы и&nbsp;фото пунктов — тестовые данные. Сроки и&nbsp;цены — с&nbsp;текущей страницы.</p></div></div></div></section>
+
 <section class="slide dark" id="s12"><span class="chip">Посмотреть вживую</span>
 <h1 style="margin-top:40px;font-size:96px;line-height:100px">Спасибо!</h1>
 <p class="lead" style="color:rgba(255,255,255,.85);max-width:640px;font-size:24px;line-height:36px">Прототип работает как сервис: поиск и&nbsp;фильтры, «открыто сейчас», карточка с&nbsp;фото и&nbsp;схемой, выбор пункта для заказа. Есть мобильная версия.</p>
